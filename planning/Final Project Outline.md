@@ -1,7 +1,37 @@
 # Final Project Outline: *Inevitable, Inc.* (working title)
 PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical website
-*Status (Dec 1): concept settled and open decisions resolved (hosting deferred). Next up: the copy template and a Manifesto prototype.*
 *Due: Monday, Dec 7, 2026*
+
+---
+
+## 0. Current Status & Handoff
+*This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
+
+**Last updated:** Tue Dec 1, 2026 (evening)
+**Current step:** Build Plan step 3, the Manifesto prototype (next up, target Wed Dec 2)
+**Completed:** steps 1–2 (all decisions made; repo and copy template set up)
+
+### Where everything lives
+| What | Where |
+|---|---|
+| Project folder (on Teddy's Mac) | `~/Documents/PHILOS244/philos244_final_project/` (in a device shell: `$HOME/mnt/PHILOS244/philos244_final_project`) |
+| Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (private for now) |
+| Copy deck (all site text) | `copy/copy-deck.md`. Teddy writes here, using `[[buzzword\|translation]]` for the translator and `^1` + a numbered **Fine print** list for footnotes |
+| This outline | Two copies, kept identical: `planning/Final Project Outline.md` in the repo **and** `claude/Final Project Outline.md` in the Claude Project |
+| Site files | Not created yet (`index.html`, `css/`, `js/` arrive in step 3) |
+
+### Working rules
+- **Update this outline** (both copies) after every commit and every finished step: status block, Build Plan table and Progress Log.
+- **Commit messages:** no Claude session links ever; no "Co-Authored-By: Claude" line unless Teddy explicitly asks in that request.
+- **Commit identity:** Teddy Sturiale <tedsturialejr@gmail.com> (set in the repo's local git config).
+- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub).
+- **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session.
+- **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him.
+- **Verify file copies:** when copying a file from the cloud workspace to the Mac, check the checksum (`md5sum`) on both sides before committing. Re-uploading an edited file under the same name once delivered a stale older version; uploading under a fresh filename fixed it.
+
+### Next actions
+1. Claude builds the Manifesto prototype (sunrise look, translator, Translate switch) with clearly marked placeholder lines.
+2. Teddy reviews the look and starts writing Day 1 in the copy deck.
 
 ---
 
@@ -131,7 +161,7 @@ The frontier-lab aesthetic is the thing being satirized, and this version double
 - **Day 7 contrast:** the unmasking drops all of it for a plain white page with ordinary type, so the shift itself feels like the lights coming on.
 
 ### Technical plan
-- Plain HTML, CSS and JavaScript with no libraries, built in the PHILOS244 folder on your computer.
+- Plain HTML, CSS and JavaScript with no libraries, built in `PHILOS244/philos244_final_project/` on Teddy's Mac.
 - All copy lives in one simple content file (headline, body, buzzword → translation pairs, footnotes), so you write without touching layout code.
 - Works on phones, works offline, and has a print layout that shows translations inline (so you can export a PDF backup).
 - **Git from day one:** the repo is created when the project folder is set up (Build Plan step 2), and changes are committed as each piece lands (template, prototype, each day's copy, revisions). The history shows the project developing over the week no matter where it's hosted. Hosting (GitHub Pages or Netlify) is decided at the end, plus a zipped folder as a backup.
@@ -249,24 +279,36 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 
 ## 6. Build Plan
 
-| # | Step | Owner |
-|---|---|---|
-| 1 | ~~Pick visual identity and confirm brand names~~ ✅ Done Dec 1 | Teddy |
-| 2 | Set up project folder + local git; build the copy template | Claude |
-| 3 | Prototype one section (Manifesto) to test the look, translator and toggle | Claude, Teddy reviews |
-| 4 | Write copy for Days 1–6 in the template | Teddy |
-| 5 | Build the full site and drop the copy in | Claude |
-| 6 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
-| 7 | Write the unmasking and AI-use disclosure | Teddy |
-| 8 | Test on desktop, phone and print-to-PDF; revise | Both |
-| 9 | Publish (GitHub Pages or Netlify) + zip backup; submit link | Teddy |
+*Commit to git after each step.*
+
+| # | Target date | Step | Owner |
+|---|---|---|---|
+| 1 | Tue Dec 1 | ~~Pick visual identity, brand names, question, day count~~ ✅ | Teddy |
+| 2 | Tue Dec 1 | ~~Set up project folder + git repo; build the copy template~~ ✅ (commit `a0e5e1f`, pushed) | Claude |
+| 3 | Wed Dec 2 | Prototype the Manifesto section (look, translator, toggle) | Claude, Teddy reviews |
+| 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening) | Teddy |
+| 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written | Claude |
+| 6 | Fri Dec 4 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
+| 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure | Teddy |
+| 8 | Sun Dec 6 | Test on desktop, phone and print-to-PDF; revise | Both |
+| 9 | Sun Dec 6 | Decide hosting, publish, make zip backup | Teddy (Claude helps) |
+| 10 | Mon Dec 7 | Buffer for last fixes; submit link + zip + disclosure | Teddy |
 
 ---
 
 ## 7. Open Decisions
-- [x] Brand names: keep *Inevitable, Inc.* / *Mindless™*, with a fictional-company disclaimer
+- [x] Brand names: keep *Inevitable, Inc.* / *Mindless™*, with a fictional-company disclaimer in the footer and on Day 7
 - [x] Audience question: "When a company tells you the future won't need your thinking, ask who's selling the replacement."
 - [x] Visual identity: "Sunrise over the event horizon"
 - [x] Day count: Days 1–6 campaign + Day 7 unmasking (Day 5 "Behind the Curtain" added to fill the week)
-- [ ] Hosting: GitHub Pages or Netlify (decide at the end)
-- [ ] Due date
+- [ ] Hosting: GitHub Pages or Netlify (decide Sun Dec 6). Git history is kept from the start either way.
+- [x] Due date: Monday, Dec 7
+
+---
+
+## 8. Progress Log
+*Newest at the bottom. One line per commit or finished step.*
+
+- **Tue Dec 1:** Concept, topic and format settled; all open decisions made except hosting (step 1 ✅).
+- **Tue Dec 1:** Created `philos244_final_project` with the copy deck template, README, .gitignore and this outline; git repo initialized and pushed to GitHub (`a0e5e1f`). Step 2 ✅.
+- **Tue Dec 1:** Added the Current Status & Handoff section and this log; synced the repo's outline with the Project copy.
