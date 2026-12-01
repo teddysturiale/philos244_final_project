@@ -1,0 +1,7 @@
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
+
+# Backup zips and exported PDFs live outside the repo
+*.zip
+*.pdf

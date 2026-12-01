@@ -1,0 +1,272 @@
+# Final Project Outline: *Inevitable, Inc.* (working title)
+PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical website
+*Status (Dec 1): concept settled and open decisions resolved (hosting deferred). Next up: the copy template and a Manifesto prototype.*
+*Due: Monday, Dec 7, 2026*
+
+---
+
+## 1. The Project at a Glance
+
+| | |
+|---|---|
+| **What** | A fake AI startup's "Launch Week" website that sells you on not thinking, then pulls back the curtain |
+| **Topic** | The hype rhetoric of AI startups and frontier labs, and how it sells cognitive outsourcing |
+| **Medium** | A single-page interactive website with a hype translator, fine print, a Real-or-Satire game and a final unmasking |
+| **Audience** | General public, no philosophy background needed |
+| **Deliverable** | Live link (GitHub Pages or Netlify, decided later) + zipped site folder as a backup + AI-use disclosure |
+| **Who** | Teddy (solo). Claude helps with code. |
+
+**The pitch in one paragraph.** Visitors land on the polished launch site of *Inevitable, Inc.*, a startup announcing its flagship product, *Mindless™*. Across six "days" of launch content, the company does what real AI companies do. It describes a superhuman future that is coming whether you like it or not, then sells you the product that saves you the effort of thinking your way through it. A "Translate" switch turns every buzzword into plain English, and the fine print quietly admits what the ads won't. A Real-or-Satire game shows how hard it is to tell the parody apart from what real companies have actually said. On Day 7, the site drops the act and asks the visitor the question the whole site has been circling.
+
+### How it meets the rubric
+
+| Criterion | How the project meets it |
+|---|---|
+| **Philosophical substance** | One clear target (hype rhetoric that sells cognitive outsourcing) and one clear question left with the audience (Section 2). The unmasking ties it to course ideas on offloading, dependence and autonomy. |
+| **Accessibility** | Humor pulls people in. The translator explains every buzzword in plain English. The unmasking is short and jargon-free. |
+| **Effort, creativity & aesthetics** | A complete fictional brand, original satire copy, interactive mechanics that *do* the critique (the translator toggle), and a real-quote game. Nothing a single prompt could produce. |
+| **Individual contributions** | Solo project. The disclosure states that the concept, copy, jokes, translations and design decisions are Teddy's, and that AI assisted with coding (and anything else it helps with). |
+
+---
+
+## 2. The Topic We're Attacking
+
+### The target
+The rhetoric AI startups and frontier labs use to talk about their products: blog posts about superintelligence, "new frontiers," "the takeoff has started," launch videos promising a transformed world. The project goes after the *pitch*, not the technology itself.
+
+### Thread 1: The Prophecy
+Companies speak in hyperbole about an AI-filled future that is arriving, that is inevitable, and that we all must prepare for. The message underneath is that the world is about to outgrow your mind.
+
+### Thread 2: The Product
+The same companies sell tools that save us the effort thinking requires: reading, writing, planning, imagining and deciding, done *for* you.
+
+### How the threads connect
+The prophecy creates the problem, and the product sells the fix. First you're told the future is superhuman and you won't keep up. Then you're offered a subscription so you don't have to try. The site's structure follows that funnel, from manifesto to product to "fear → fix" to pricing.
+
+**Overpromise, underdeliver.** The pitch promises superintelligence. What arrives is often less impressive, sometimes literally people behind a curtain (Builder.ai). Meanwhile the habit of handing off your thinking stays with you.
+
+### The salvation pitch (Teddy's framing)
+AI startups sell their product as protection from an inevitable future, the way a cult sells its beliefs as the only way to snatch salvation from the jaws of damnation. The structure is the same. First comes the prophecy (the end times are coming, and they can't be stopped). Then comes the fear of being left behind. Then comes the offer of salvation, available only through what the prophet happens to be selling. "Prepare for what's coming" does the same work as "repent before it's too late."
+
+- **Where it can show up in the campaign:**
+  - **Day 1 Manifesto:** write the founder's letter in a quasi-scriptural cadence (prophecy, the faithful, those who will be left behind).
+  - **Day 3 Fear → Fix:** each pair works as a tiny sermon, damnation on the left and salvation on the right.
+  - **Day 4 Pricing:** tiers as levels of salvation, with the top tier for the truly devoted.
+  - **"Day 7" unmasking:** the creation-week joke becomes deliberate ("on the seventh day…").
+  - **Unmasking:** one plain line naming the parallel.
+- **Keep it fair:** the comparison is about the *structure of the pitch* (prophecy → fear → salvation through the product), not a claim that AI companies are literally cults.
+- **Supporting material:** commentators have made a similar observation about real posts. Nieman Lab and Mashable coverage of Altman's "The Gentle Singularity" (June 2025) both described it as almost religious. Worth citing in the unmasking if you use the parallel (verify the exact wording first).
+
+### The question the audience leaves with ✅
+> **"When a company tells you the future won't need your thinking, ask who's selling the replacement."**
+
+It goes on the Day 7 unmasking page, set large, as the last thing the visitor reads. *(Alternates considered: "If the future is so inevitable, why do they need to sell it this hard?" and "What do you lose when you're convinced your own mind isn't enough?" Either could work as a secondary line.)*
+
+### What the project is *not* saying (keeps it fair)
+- Not "AI is useless" or "never use AI."
+- Not "all offloading is bad." Writing, calculators and search all offload cognition, and Socrates worried that writing would ruin memory.
+- The target is the *rhetoric* that pushes people from using a tool to depending on it. The honest alternative is **cognitive sustainability**: use tools in ways that still keep your own abilities working.
+
+### Course connections (for the unmasking, kept light)
+- **Cognitive Outsourcing slides**
+  - What can be outsourced: reading, writing, planning, imagining, thinking. These are literally Mindless™'s feature list.
+  - Social and economic pressure raises cognitive demand, and higher demand drives offloading. Hype manufactures that pressure.
+  - Assistance → substitution → dependence.
+  - Evidence on memory and ownership: users struggled to recall or quote their own AI-assisted essays.
+  - Cognitive debt vs. cognitive sustainability.
+- **Risko & Gilbert (2016):** our judgments of our own abilities can be wrong, and they shape how much we offload. Hype targets exactly those self-judgments.
+- **Browne & Watzl (2026):** a market can undermine the autonomy that is supposed to justify it.
+- **Socrates on writing** (*Phaedrus*): the classic "new technology will rot our minds" worry, which the unmasking should acknowledge.
+
+### Real-world material bank
+*Use in the Real-or-Satire game. Re-check every quote word for word against the primary source before publishing, and keep each one short.*
+
+| Material | Source | Notes |
+|---|---|---|
+| "We are past the event horizon; the takeoff has started." | Sam Altman, "The Gentle Singularity," blog.samaltman.com, June 10, 2025 | Opening line. The same post also claims ChatGPT is already more powerful than any human who has ever lived (pull the exact wording when verifying). |
+| "Developing superintelligence is now in sight." | Mark Zuckerberg, "Personal Superintelligence," Meta, July 30, 2025 | The letter's framing is "personal superintelligence for everyone." |
+| "a country of geniuses in a datacenter" | Dario Amodei, "Machines of Loving Grace," Oct. 2024 | **Fairness note:** he also says this could be 1–2 years away *or considerably further out*. If you use the quote, don't present it as a firm prediction. |
+| Builder.ai marketed its AI as able to build software "as easily as ordering pizza" | Reported by TechSpot / Bloomberg, May 2025 | The work was largely done by roughly 700 human engineers. A 2022 internal memo reportedly told staff to keep human labor out of the story. Great for the "behind the curtain" fine print. |
+| Friend's $1M+ NYC subway campaign for an AI companion pendant, widely defaced by riders | NYT, TechCrunch, Business Insider, Sept.–Oct. 2025 | A real precedent for an AI ad campaign colliding with public backlash. Optional mention in the unmasking. |
+
+**Rules:** no invented quotes attributed to real people anywhere on the site. Real quotes appear *only* in the Real-or-Satire game, with sources shown.
+
+---
+
+## 3. The Medium
+
+### Concept
+The site *is* the company. Everything stays in character (copy, design, legal footer) until the unmasking. Visitors should be half-convinced for the first scroll.
+
+### Brand ✅
+- **Company:** *Inevitable, Inc.* (the name is Thread 1)
+- **Product:** *Mindless™* (the name is Thread 2)
+- **Name overlap:** real AI companies use similar names (Inevitable AI Group, and several AI apps called "Mindless"). Since only the professor will see the site, a disclaimer in the footer and on Day 7 covers it: *"Inevitable, Inc. and Mindless™ are fictional. This site is satire and is not affiliated with any real company or product."*
+
+### Structure ✅
+- One scrolling page laid out as **Launch Week**: Days 1–6 are the campaign, and **Day 7 is the unmasking**, a deliberate creation-week joke that fits the salvation framing ("and on the seventh day…").
+- Everything is visible from the moment the site loads. Nothing is time-locked.
+- A sticky day menu (Day 1 … Day 7) lets a grader jump around or read straight through.
+
+### Signature mechanics
+1. **The hype translator (main layer)**
+   - Buzzwords get a subtle dotted underline. Hovering (or tapping on mobile) shows a plain-English translation.
+   - A global **"Translate"** switch flips every buzzword on the page at once, turning the whole campaign from pitch into plain English. This is the centerpiece moment, and it lets a grader see every translation without hovering.
+2. **Fine print (secondary layer)**
+   - Small asterisks on selected claims, with tiny gray disclaimers at the bottom of the ad. They're a little too long and a little too honest.
+   - Use on a few ads, where a footnote is funnier than a translation.
+3. **Real or Satire?** Interactive cards. Visitors guess, then the answer, source and date are revealed. A running score adds to the fun.
+4. **The unmasking.** The brand styling falls away into a plain, sincere page.
+
+### Site-wide elements
+- Header: logo, tagline, "Join the waitlist" button (it goes nowhere, or to the unmasking).
+- Sticky Launch Week menu and the Translate switch.
+- Footer: fake company boilerplate, "© Inevitable, Inc. All futures reserved," a fake legal line, the fictional-company disclaimer, plus a small "About this project" link for anyone who wants it early.
+
+### Visual identity ✅ "Sunrise over the event horizon"
+The frontier-lab aesthetic is the thing being satirized, and this version doubles as heavenly imagery for the salvation framing.
+- **Palette:** near-black night sky fading into an amber and rose dawn glow, with faint stars.
+- **Type:** huge, thin, elegant serif headlines; a clean sans-serif for body text.
+- **Mood:** reverent, calm, cosmic. Lots of empty space, slow fades, light breaking over a horizon line.
+- **Day 7 contrast:** the unmasking drops all of it for a plain white page with ordinary type, so the shift itself feels like the lights coming on.
+
+### Technical plan
+- Plain HTML, CSS and JavaScript with no libraries, built in the PHILOS244 folder on your computer.
+- All copy lives in one simple content file (headline, body, buzzword → translation pairs, footnotes), so you write without touching layout code.
+- Works on phones, works offline, and has a print layout that shows translations inline (so you can export a PDF backup).
+- **Git from day one:** the repo is created when the project folder is set up (Build Plan step 2), and changes are committed as each piece lands (template, prototype, each day's copy, revisions). The history shows the project developing over the week no matter where it's hosted. Hosting (GitHub Pages or Netlify) is decided at the end, plus a zipped folder as a backup.
+
+### Who does what
+
+| Teddy | Claude |
+|---|---|
+| Concept, brand names, question wording | Page layout and styling to Teddy's direction |
+| All ad copy, jokes, testimonials, pricing tiers | Translator, toggle and fine-print mechanics |
+| Every buzzword → translation pair | Real-or-Satire game logic |
+| Fine print | Dropping the copy into place, testing, print layout |
+| Real-or-Satire selection (and verifying quotes) | Help setting up git and hosting |
+| Unmasking text, AI-use disclosure, final design calls | |
+
+---
+
+## 4. Campaign Outline: Launch Week
+
+*For each day: what it pokes at, what's on the page, where the translator and fine print go, and what you write. These are directions, not finished copy.*
+
+### Day 1: The Manifesto
+- **Pokes at:** the visionary founder's blog post (Thread 1)
+- **On the page:**
+  - A long-form letter from the founder in sweeping, sunrise language: the dawn of a new age, the world isn't ready, history will remember who prepared.
+  - An embedded "slide from our Series A deck" that mocks startup culture: market size of every human brain, a hockey-stick chart, "Why now? Because it's inevitable."
+- **Translator:** heavy. This is where most of the grand buzzwords live (abundance, frontier, event horizon, takeoff, humanity's next chapter).
+- **Fine print:** on the timeline claim ("superintelligence by next year*").
+- **You write:** the letter (~200–300 words), the deck slide, 6–10 translation pairs.
+- **Direction:** play it completely straight. The joke is how close it sounds to the real thing.
+
+### Day 2: Meet Mindless™
+- **Pokes at:** the product launch (Thread 2)
+- **On the page:**
+  - Product hero section: "Mindless™ reads, writes, plans, imagines and decides, so you don't have to."
+  - Feature cards built from the course's list of what can be outsourced, each sold as a convenience.
+  - A "How it works" section that is three steps, all of them "relax."
+- **Translator:** medium, on feature language ("frictionless," "cognitive overhead," "unlock your time").
+- **Fine print:** on the features (e.g. a quiet note that users may have trouble remembering work Mindless™ did for them).
+- **You write:** the hero line, 5 feature cards, the how-it-works steps, 4–6 translations, 2–3 footnotes.
+
+### Day 3: The Future Is Coming
+- **Pokes at:** the funnel itself, where fear sells the fix (both threads)
+- **On the page:** three or four **Fear → Fix** pairs, side by side.
+  - Left panel: a prophecy ("By 2030, the world will move faster than any human mind").
+  - Right panel: the product's answer ("Mindless™ moves for you").
+- **Translator:** light, so the structure does the work.
+- **Fine print:** one footnote on the source of a prophecy ("*Source: our CEO, who sells Mindless™").
+- **You write:** 3–4 prophecy/fix pairs.
+- **Direction:** this is where the audience should first *feel* the pattern. Keep each pair punchy.
+
+### Day 4: Plans, Pricing & Happy Customers
+- **Pokes at:** monetizing dependence
+- **On the page:**
+  - **Pricing tiers** that think more for you as you pay more (e.g. Free / Plus / Pro / "Inevitable"). The top tier's feature list should be absurd, and can read like levels of salvation.
+  - **Testimonials** from clearly fictional customers who are thrilled and can't remember their own work.
+- **Translator:** on pricing language ("seamless," "enterprise-grade," "AI-native").
+- **Fine print:** heavy here, since pricing pages are where fine print naturally lives (auto-renewal of your dependence, etc.).
+- **You write:** 3–4 tiers, 3–4 testimonials, 4–6 footnotes.
+- **Direction:** testimonials must be obviously fictional (invented names and situations), never styled to look like real reviews.
+
+### Day 5: Behind the Curtain
+- **Pokes at:** overpromise, underdeliver
+- **On the page:**
+  - A **"leaked" internal memo** (email screenshot or sticky-note style) where the company admits the product is less than promised, a nod to Builder.ai.
+  - A cheerful **status page / changelog** where "superintelligence" keeps getting pushed back ("ETA: next quarter") while minor fixes are announced as breakthroughs.
+- **Translator:** on corporate damage-control language ("temporary capability gap," "human-in-the-loop," "we're just getting started").
+- **Fine print:** on the status page's delivery dates.
+- **You write:** the memo (~100–150 words), 4–6 status/changelog entries, 3–5 translations.
+- **Direction:** the first crack in the facade. The company is still in character; it just doesn't realize how bad this looks.
+
+### Day 6: Real or Satire?
+- **Pokes at:** how indistinguishable real hype has become (Thread 1)
+- **On the page:**
+  - 8–10 cards, about half real quotes from the material bank and half your own fake Inevitable, Inc. copy.
+  - The visitor clicks "Real" or "Satire," then the card flips to show the answer, plus the source and date for real ones.
+  - A score appears at the end ("You scored 5/10. That's the problem.").
+- **You write:** 4–5 fake quotes that sound as real as possible, and you pick and verify the real ones.
+- **Direction:** fairness matters. Use real quotes accurately and in context, and include the Amodei caveat if you use his line.
+
+### Day 7: The Unmasking
+- **Pokes at:** nothing. This is the sincere turn ("and on the seventh day…").
+- **On the page:**
+  - The sunrise styling falls away into a plain white page (the translator switch locks on, or the page visually "peels" to plain text).
+  - The fictional-company disclaimer.
+  - **What this was:** a short explanation of the satire.
+  - **The two threads in plain language:** the prophecy and the product, and how one sells the other.
+  - **Why it matters:** offloading → dependence, lost memory and ownership, and pressure manufactured by hype. Brief, citing the course ideas.
+  - **The fair point:** offloading isn't new or always bad (Socrates and writing). The alternative is cognitive sustainability, not rejecting AI.
+  - **The question** (from Section 2), set large, as the last thing the visitor reads.
+  - Sources, the AI-use disclosure, and your name.
+- **You write:** all of it, kept to about 300–400 words so it stays public-facing and not an essay.
+
+---
+
+## 5. Writing Kit
+
+### Hype vocabulary (genre words to parody, not real quotes)
+frontier · event horizon · takeoff · abundance · inevitable · superintelligence · a new era · humanity's next chapter · democratize · unlock human potential · frictionless · AI-native · 10x · agentic · for the benefit of all humanity · the world isn't ready · the last ___ you'll ever need · we're just getting started
+
+### Translator guidelines
+- 3–10 translations per section. Concentrate them where the hype is thickest.
+- Keep translations short (under ~12 words), plain and dry. Honest rather than mean.
+- Vary the jokes so not every translation is "they want your money."
+- The translations together should quietly tell the real story (dependence, pressure, overpromising).
+
+### Fine print guidelines
+- 1–3 footnotes per ad, max. A few great ones beat many okay ones.
+- Write them like real disclaimers: passive voice, oddly specific, slightly too long.
+
+### Tone
+Deadpan. Never wink at the audience before the unmasking. The site should feel like it was made by a company that believes every word.
+
+---
+
+## 6. Build Plan
+
+| # | Step | Owner |
+|---|---|---|
+| 1 | ~~Pick visual identity and confirm brand names~~ ✅ Done Dec 1 | Teddy |
+| 2 | Set up project folder + local git; build the copy template | Claude |
+| 3 | Prototype one section (Manifesto) to test the look, translator and toggle | Claude, Teddy reviews |
+| 4 | Write copy for Days 1–6 in the template | Teddy |
+| 5 | Build the full site and drop the copy in | Claude |
+| 6 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
+| 7 | Write the unmasking and AI-use disclosure | Teddy |
+| 8 | Test on desktop, phone and print-to-PDF; revise | Both |
+| 9 | Publish (GitHub Pages or Netlify) + zip backup; submit link | Teddy |
+
+---
+
+## 7. Open Decisions
+- [x] Brand names: keep *Inevitable, Inc.* / *Mindless™*, with a fictional-company disclaimer
+- [x] Audience question: "When a company tells you the future won't need your thinking, ask who's selling the replacement."
+- [x] Visual identity: "Sunrise over the event horizon"
+- [x] Day count: Days 1–6 campaign + Day 7 unmasking (Day 5 "Behind the Curtain" added to fill the week)
+- [ ] Hosting: GitHub Pages or Netlify (decide at the end)
+- [ ] Due date
