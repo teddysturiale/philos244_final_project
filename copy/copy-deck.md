@@ -23,6 +23,8 @@ Wrap a buzzword or phrase like this:
 Example of the syntax: `This sentence has a [[fancy phrase|plain meaning]] in it.`
 On the site, "fancy phrase" gets a dotted underline. Hovering shows "plain meaning," and the Translate switch swaps it in everywhere.
 
+**Swap test:** the Translate switch drops the translation straight into the sentence, so read the sentence with the translation in place and make sure it still works. If it doesn't, move the brackets to include a neighboring word (`[[the event horizon|a physics term…]]`, not `the [[event horizon|a physics term…]]`). If the buzzword starts a sentence, start the translation with a capital letter too.
+
 **2. Fine print (footnotes)**
 
 Put `^1`, `^2`, etc. right after the claim, then write the footnote under that section's **Fine print** heading with the same number.
@@ -48,19 +50,23 @@ Mindless™
 
 ### Tagline (under the logo)
 _Guide: one short line in the sunrise voice._
-TODO
+_DRAFT (Claude stand-in, replace):_
+The future is already here. Stop resisting it.
 
 ### Header button
 _Guide: e.g. "Join the waitlist." It will link to Day 7._
-TODO
+_DRAFT (Claude stand-in, replace):_
+Join the waitlist
 
 ### Footer boilerplate
 _Guide: one or two sentences of "About Inevitable, Inc." corporate filler._
-TODO
+_DRAFT (Claude stand-in, replace):_
+Inevitable, Inc. builds the tools humanity will need for the future that is already on its way. We are headquartered at the edge of what's possible and remote-first everywhere else.
 
 ### Footer legal line
 _Guide: fake legal text, e.g. the "All futures reserved" joke._
-TODO
+_DRAFT (Claude stand-in, replace):_
+© 2026 Inevitable, Inc. All futures reserved. Mindless™ is a trademark of Inevitable, Inc.
 
 ### Fictional-company disclaimer
 Inevitable, Inc. and Mindless™ are fictional. This site is satire and is not affiliated with any real company or product.
@@ -71,25 +77,46 @@ Inevitable, Inc. and Mindless™ are fictional. This site is satire and is not a
 
 _Guide: the founder's letter. Sunrise language, quasi-scriptural cadence (prophecy, the faithful, those left behind). Play it completely straight. ~200–300 words, 6–10 translations._
 
+> **DRAFT (Claude stand-in, replace).** Everything in Day 1 below was drafted by Claude so you could see the tone and the mechanics on the prototype. Rewrite it in your own words. If any of this wording survives into the final site, mention it in the AI-use disclosure.
+
 ### Section title
-TODO
+A Letter to Those Who Will Be Ready
 
 ### Founder name and title (fictional)
-TODO
+Julian Vale, Founder & Chief Visionary Officer
 
 ### Letter
-TODO
+To the [[early believers|people on our waitlist]],
+
+There are moments when history stops asking permission. This is one of them.
+
+We are standing at [[the event horizon|a physics term we borrowed because it sounds final]]. Behind us lies the long night of human effort, the reading and drafting and deciding, all of it done by hand, one tired mind at a time. Ahead of us, something brighter is rising. [[Superintelligence|A product we have not built yet]] will arrive within the year.^1 It will not wait for the hesitant. It will not slow down for the unprepared.
+
+We did not choose this future. We simply saw it first.
+
+The doubters will say what doubters have always said. They said it about fire. They said it about the printing press. [[Every new era|Every product launch]] has its skeptics, and every skeptic is eventually [[left behind|anxious enough to sign up]].
+
+That is why we built Inevitable. Not to stop what is coming, because nothing can stop what is coming, but to make sure you meet it [[prepared|subscribed]].
+
+The world ahead will move faster than any human mind can follow. You were never meant to keep up. You were meant to be [[carried|dependent on us]].
+
+So come as you are, and bring nothing. Leave your doubts, your drafts and your half-finished thoughts at the door. On the other side waits a [[frictionless|thought-free]] life of [[abundance|monthly billing]], where no question must be wrestled with and no decision must be yours alone.
+
+[[Humanity's next chapter|Our next funding round]] is already being written. The only question is whether your name will be in it.
+
+The light is coming. Be ready.
 
 ### Series A deck slide
 _Guide: one slide's worth. A headline, a market-size line, a "Why now?" line. The hockey-stick chart is drawn in code, so just give its label._
 
-- **Slide headline:** TODO
-- **Market size line:** TODO
-- **"Why now?" line:** TODO
-- **Chart label:** TODO
+- **Slide headline:** Mindless™ · The Last Thought You'll Ever Need
+- **Market size line:** [[Total addressable market|everyone, which includes you]] · 8.1 billion human brains, every one of them overworked
+- **"Why now?" line:** Why now? Because it's inevitable.
+- **Chart label:** Human reliance on Mindless™ (projected)^2
 
 #### Fine print
-1. TODO
+1. "Within the year" refers to a rolling twelve-month period beginning on the date this letter is read. Inevitable, Inc. makes no representation as to which year. Forward-looking statements are forward-looking. Past prophecies are not indicative of future prophecies.
+2. Projections assume continued adoption, continued funding and the continued absence of second thoughts. Chart not drawn to scale. Chart not drawn to anything.
 
 ---
 
