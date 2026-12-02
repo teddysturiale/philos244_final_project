@@ -7,9 +7,9 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 ## 0. Current Status & Handoff
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
-**Last updated:** Tue Dec 1, 2026 (evening)
-**Current step:** Build Plan step 3, the Manifesto prototype (next up, target Wed Dec 2)
-**Completed:** steps 1–2 (all decisions made; repo and copy template set up)
+**Last updated:** Wed Dec 2, 2026 (midday)
+**Current step:** Build Plan step 3 is built and committed (`e2fa005`), waiting on Teddy's review. Step 4 (Teddy writes Day 1 onward) is next.
+**Completed:** steps 1–3 (all decisions made; repo and copy template set up; Manifesto prototype built)
 
 ### Where everything lives
 | What | Where |
@@ -18,7 +18,7 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 | Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (private for now) |
 | Copy deck (all site text) | `copy/copy-deck.md`. Teddy writes here, using `[[buzzword\|translation]]` for the translator and `^1` + a numbered **Fine print** list for footnotes |
 | This outline | Two copies, kept identical: `planning/Final Project Outline.md` in the repo **and** `claude/Final Project Outline.md` in the Claude Project |
-| Site files | Not created yet (`index.html`, `css/`, `js/` arrive in step 3) |
+| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. Day 1 and the Day 7 plain page are built; Days 2–6 are dashed "Build placeholder" boxes until their copy is written |
 
 ### Working rules
 - **Update this outline** (both copies) after every commit and every finished step: status block, Build Plan table and Progress Log.
@@ -26,12 +26,22 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 - **Commit identity:** Teddy Sturiale <tedsturialejr@gmail.com> (set in the repo's local git config).
 - **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub).
 - **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session.
-- **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him.
+- **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him. *Exception (Dec 2):* at Teddy's request, Claude drafted a stand-in Day 1 letter and site-wide lines so the prototype shows the tone. They're marked "DRAFT (Claude stand-in, replace)" in the copy deck. If any of that wording survives, the AI-use disclosure has to say so.
+- **Copy goes in by hand (decided Dec 2):** Claude places the copy deck's text into `index.html` by hand, converting `[[buzzword|translation]]` to `<span class="hype" data-tr="translation">buzzword</span>` and `^1` to a fine-print footnote. No converter script, because the site must open by double-clicking `index.html` (browsers block a page from loading a separate local file). **The copy deck is the master:** Teddy edits there first, and Claude carries every change over so the two never disagree.
+- **Swap test for translations:** the Translate switch drops each translation straight into its sentence, so the sentence must still read correctly with the translation in place. Bracket the neighboring word if needed (`[[the event horizon|…]]`). The script capitalizes a translation automatically when the buzzword starts with a capital.
+- **Checking the page:** before committing, Claude screenshots the site in the cloud workspace (Playwright + Chrome) at desktop and phone sizes, with Translate on and off, plus a print-to-PDF. Fonts differ there; on Teddy's Mac headlines render in Didot.
 - **Verify file copies:** when copying a file from the cloud workspace to the Mac, check the checksum (`md5sum`) on both sides before committing. Re-uploading an edited file under the same name once delivered a stale older version; uploading under a fresh filename fixed it.
 
 ### Next actions
-1. Claude builds the Manifesto prototype (sunrise look, translator, Translate switch) with clearly marked placeholder lines.
-2. Teddy reviews the look and starts writing Day 1 in the copy deck.
+1. **Teddy:** push `e2fa005`, open `index.html` on the Mac and review the look (hero sunrise, letter, Series A slide, Translate switch, hover/tap tooltips, phone view, Day 7 contrast). Send back any design changes.
+2. **Teddy:** rewrite Day 1 in the copy deck in his own words, replacing the marked Claude stand-in draft, then start Day 2.
+3. **Claude:** swap Teddy's Day 1 into `index.html`, apply review changes, and build each later day's layout as its copy lands (step 5).
+
+### Design calls for Teddy to confirm
+- **Company footer placement:** the in-character footer (boilerplate, legal line, disclaimer, "About this project") sits between Day 6 and Day 7, as the end of the "company site." That keeps the closing question as the last thing on the page.
+- **Translate switch look:** buzzwords flip to the translation in a gold highlight. With Translate on, hovering a highlight shows what the company originally said ("They said").
+- **Fine print style:** numbered asterisks (`*1`) on the claim, tiny gray notes at the bottom of each day.
+- **Phones:** the "Join the waitlist" button hides below 400px wide (Day 7 is still in the menu).
 
 ---
 
@@ -162,7 +172,8 @@ The frontier-lab aesthetic is the thing being satirized, and this version double
 
 ### Technical plan
 - Plain HTML, CSS and JavaScript with no libraries, built in `PHILOS244/philos244_final_project/` on Teddy's Mac.
-- All copy lives in one simple content file (headline, body, buzzword → translation pairs, footnotes), so you write without touching layout code.
+- All copy lives in `copy/copy-deck.md`, so you write without touching layout code. Claude places it into `index.html` by hand (see Working rules).
+- No web fonts, so it works offline. Headlines use Didot on Macs and fall back to Palatino or Georgia elsewhere.
 - Works on phones, works offline, and has a print layout that shows translations inline (so you can export a PDF backup).
 - **Git from day one:** the repo is created when the project folder is set up (Build Plan step 2), and changes are committed as each piece lands (template, prototype, each day's copy, revisions). The history shows the project developing over the week no matter where it's hosted. Hosting (GitHub Pages or Netlify) is decided at the end, plus a zipped folder as a backup.
 
@@ -285,7 +296,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 |---|---|---|---|
 | 1 | Tue Dec 1 | ~~Pick visual identity, brand names, question, day count~~ ✅ | Teddy |
 | 2 | Tue Dec 1 | ~~Set up project folder + git repo; build the copy template~~ ✅ (commit `a0e5e1f`, pushed) | Claude |
-| 3 | Wed Dec 2 | Prototype the Manifesto section (look, translator, toggle) | Claude, Teddy reviews |
+| 3 | Wed Dec 2 | ~~Prototype the Manifesto section (look, translator, toggle)~~ ✅ built (commit `e2fa005`); Teddy reviewing | Claude, Teddy reviews |
 | 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening) | Teddy |
 | 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written | Claude |
 | 6 | Fri Dec 4 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
@@ -312,3 +323,5 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Tue Dec 1:** Concept, topic and format settled; all open decisions made except hosting (step 1 ✅).
 - **Tue Dec 1:** Created `philos244_final_project` with the copy deck template, README, .gitignore and this outline; git repo initialized and pushed to GitHub (`a0e5e1f`). Step 2 ✅.
 - **Tue Dec 1:** Added the Current Status & Handoff section and this log; synced the repo's outline with the Project copy.
+- **Wed Dec 2:** Decided to place copy into the site by hand instead of using a converter script; the copy deck stays the master.
+- **Wed Dec 2:** Built the Manifesto prototype (`e2fa005`). Sunrise hero, sticky Launch Week menu, Translate switch, hover/tap translator, fine print, Series A slide with a hockey-stick chart, Days 2–6 placeholders, plain-white Day 7 with the closing question, in-character footer, phone layout and a print layout that shows translations inline. Day 1 uses a marked Claude stand-in draft at Teddy's request. Checked at desktop, phone and print. Step 3 ✅ (pending Teddy's review).
