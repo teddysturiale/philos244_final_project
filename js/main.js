@@ -146,6 +146,86 @@
     });
   }
 
+  /* ---------- Testimonial avatars (initials from the invented name) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".testimonial"), function (t) {
+    var name = t.querySelector(".t-name");
+    var avatar = t.querySelector(".avatar");
+    if (!name || !avatar) return;
+    var words = name.textContent.replace(/[\[\]]/g, "").trim().split(/\s+/);
+    var initials = words.length > 1 ? words[0].charAt(0) + words[words.length - 1].charAt(0) : words[0].charAt(0);
+    avatar.textContent = initials.toUpperCase();
+  });
+
+  /* ---------- Day 6 · Real or Satire? ---------- */
+  // Each card: <article class="rs-card" data-answer="real|satire"> with two
+  // buttons (data-guess). Score messages live on .game as data-msg-high/mid/low.
+  var game = document.querySelector(".game");
+  if (game) {
+    var cards = Array.prototype.slice.call(game.querySelectorAll(".rs-card"));
+    var scoreNum = game.querySelector(".score-num");
+    var scoreAnswered = game.querySelector(".score-answered");
+    var scoreTotal = game.querySelector(".score-total");
+    var finalLine = game.querySelector(".game-final");
+    var message = game.querySelector(".game-message");
+    var label = { real: "Real", satire: "Satire" };
+    var right = 0;
+    var answered = 0;
+
+    scoreTotal.textContent = cards.length;
+    cards.forEach(function (card) {
+      var verdict = card.querySelector(".rs-verdict");
+      // Used by the print layout, which shows every answer.
+      verdict.setAttribute("data-answer-label", "Answer · " + label[card.getAttribute("data-answer")]);
+    });
+
+    function updateScore() {
+      scoreNum.textContent = right;
+      scoreAnswered.textContent = answered;
+      if (answered === cards.length) {
+        var share = right / cards.length;
+        var key = share >= 0.8 ? "high" : share >= 0.5 ? "mid" : "low";
+        finalLine.textContent = "You scored " + right + "/" + cards.length + ".";
+        message.textContent = game.getAttribute("data-msg-" + key) || "";
+        game.classList.add("is-done");
+      }
+    }
+
+    cards.forEach(function (card) {
+      var buttons = card.querySelectorAll("[data-guess]");
+      Array.prototype.forEach.call(buttons, function (btn) {
+        btn.addEventListener("click", function () {
+          if (card.classList.contains("is-answered")) return;
+          var answer = card.getAttribute("data-answer");
+          var correct = btn.getAttribute("data-guess") === answer;
+          card.classList.add("is-answered", correct ? "is-right" : "is-wrong");
+          btn.classList.add("is-picked");
+          Array.prototype.forEach.call(buttons, function (b) { b.disabled = true; });
+          card.querySelector(".rs-verdict").textContent =
+            (correct ? "Correct. " : "Not quite. ") + "This one is " + label[answer].toLowerCase() + ".";
+          answered += 1;
+          if (correct) right += 1;
+          updateScore();
+        });
+      });
+    });
+
+    game.querySelector(".game-reset").addEventListener("click", function () {
+      right = 0;
+      answered = 0;
+      cards.forEach(function (card) {
+        card.classList.remove("is-answered", "is-right", "is-wrong");
+        card.querySelector(".rs-verdict").textContent = "";
+        Array.prototype.forEach.call(card.querySelectorAll("[data-guess]"), function (b) {
+          b.disabled = false;
+          b.classList.remove("is-picked");
+        });
+      });
+      game.classList.remove("is-done");
+      updateScore();
+      cards[0].scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+    });
+  }
+
   /* ---------- Reveal on scroll ---------- */
   var reveals = document.querySelectorAll(".reveal");
   if (reduceMotion || !("IntersectionObserver" in window)) {
