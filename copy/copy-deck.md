@@ -77,7 +77,7 @@ Inevitable, Inc. and Mindless™ are fictional. This site is satire and is not a
 
 _Guide: the founder's letter. Sunrise language, quasi-scriptural cadence (prophecy, the faithful, those left behind). Play it completely straight. ~200–300 words, 6–10 translations._
 
-> **DRAFT (Claude stand-in, replace).** Everything in Day 1 below was drafted by Claude so you could see the tone and the mechanics on the prototype. Rewrite it in your own words. If any of this wording survives into the final site, mention it in the AI-use disclosure.
+> **Status (Dec 6).** Teddy revised the letter (new lines in paragraphs 2 and 5, plus the “People dislike…” paragraph). The rest of Day 1 (section title, founder name, most of the letter’s wording, the translations, the slide and the fine print) is still Claude’s stand-in draft. Revise whatever you want to make your own; whatever Claude wording stays should be mentioned in the AI-use disclosure.
 
 ### Section title
 A Letter to Those Who Will Be Ready
@@ -88,13 +88,15 @@ Julian Vale, Founder & Chief Visionary Officer
 ### Letter
 To the [[early believers|people on our waitlist]],
 
-There are moments when history stops asking permission. This is one of them.
+There are moments when history stops asking permission. This is one of those critical junctures.
 
 We are standing at [[the event horizon|a physics term we borrowed because it sounds final]]. Behind us lies the long night of human effort, the reading and drafting and deciding, all of it done by hand, one tired mind at a time. Ahead of us, something brighter is rising. [[Superintelligence|A product we have not built yet]] will arrive within the year.^1 It will not wait for the hesitant. It will not slow down for the unprepared.
 
-We did not choose this future. We simply saw it first.
+We did not choose this future. We are simply lucky enough to be the first generation to overlap with technology’s ultimate destiny.
 
 The doubters will say what doubters have always said. They said it about fire. They said it about the printing press. [[Every new era|Every product launch]] has its skeptics, and every skeptic is eventually [[left behind|anxious enough to sign up]].
+
+People dislike what they don’t understand. But with technology advancing so fast, we are rapidly approaching the day when machines are more complex than us. More capable. Faster moving. Less emotional.
 
 That is why we built Inevitable. Not to stop what is coming, because nothing can stop what is coming, but to make sure you meet it [[prepared|subscribed]].
 
