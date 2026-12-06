@@ -7,9 +7,9 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 ## 0. Current Status & Handoff
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
-**Last updated:** Wed Dec 2, 2026 (midday)
-**Current step:** Build Plan step 3 is built and committed (`e2fa005`), waiting on Teddy's review. Step 4 (Teddy writes Day 1 onward) is next.
-**Completed:** steps 1–3 (all decisions made; repo and copy template set up; Manifesto prototype built)
+**Last updated:** Sun Dec 6, 2026 (late morning)
+**Current step:** Build Plan step 4, copy for Days 1–6. Teddy's revised founder letter is in the site (`f40a5d5`). Days 2–6, the Real-or-Satire quotes and the Day 7 unmasking still have no copy, and the project is due tomorrow (Mon Dec 7).
+**Completed:** steps 1–3; step 4 started (Day 1 letter revised by Teddy)
 
 ### Where everything lives
 | What | Where |
@@ -24,8 +24,9 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 - **Update this outline** (both copies) after every commit and every finished step: status block, Build Plan table and Progress Log.
 - **Commit messages:** no Claude session links ever; no "Co-Authored-By: Claude" line unless Teddy explicitly asks in that request.
 - **Commit identity:** Teddy Sturiale <tedsturialejr@gmail.com> (set in the repo's local git config).
-- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub).
-- **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session.
+- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `ed1e68b` as of Dec 6.
+- **Getting Teddy's copy:** Teddy drafts in a Google Doc on his **wisc.edu** Drive, which is *not* the Drive connected to Claude. He pastes the text into chat (or downloads it as .txt into `PHILOS244`). Text copied from the rendered site arrives without translations and with line breaks after each buzzword; keep the existing translations unless he says otherwise.
+- **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session. **Ask for it before the first commit of a session.** Without it, a commit succeeds but leaves `.git/HEAD.lock` and `.git/objects/maintenance.lock` behind, which break Teddy's next git command until they're removed.
 - **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him. *Exception (Dec 2):* at Teddy's request, Claude drafted a stand-in Day 1 letter and site-wide lines so the prototype shows the tone. They're marked "DRAFT (Claude stand-in, replace)" in the copy deck. If any of that wording survives, the AI-use disclosure has to say so.
 - **Copy goes in by hand (decided Dec 2):** Claude places the copy deck's text into `index.html` by hand, converting `[[buzzword|translation]]` to `<span class="hype" data-tr="translation">buzzword</span>` and `^1` to a fine-print footnote. No converter script, because the site must open by double-clicking `index.html` (browsers block a page from loading a separate local file). **The copy deck is the master:** Teddy edits there first, and Claude carries every change over so the two never disagree.
 - **Swap test for translations:** the Translate switch drops each translation straight into its sentence, so the sentence must still read correctly with the translation in place. Bracket the neighboring word if needed (`[[the event horizon|…]]`). The script capitalizes a translation automatically when the buzzword starts with a capital.
@@ -33,9 +34,9 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 - **Verify file copies:** when copying a file from the cloud workspace to the Mac, check the checksum (`md5sum`) on both sides before committing. Re-uploading an edited file under the same name once delivered a stale older version; uploading under a fresh filename fixed it.
 
 ### Next actions
-1. **Teddy:** push `e2fa005`, open `index.html` on the Mac and review the look (hero sunrise, letter, Series A slide, Translate switch, hover/tap tooltips, phone view, Day 7 contrast). Send back any design changes.
-2. **Teddy:** rewrite Day 1 in the copy deck in his own words, replacing the marked Claude stand-in draft, then start Day 2.
-3. **Claude:** swap Teddy's Day 1 into `index.html`, apply review changes, and build each later day's layout as its copy lands (step 5).
+1. **Teddy:** push `f40a5d5`. Send any further Day 1 changes (section title, founder name, translations, slide, fine print are still Claude's stand-in) and any design changes from reviewing the prototype.
+2. **Teddy:** write copy for Days 2–6, the Day 7 unmasking and the AI-use disclosure, and pick and verify the Real-or-Satire quotes. Paste each piece as it's done.
+3. **Claude:** build each day's layout and drop the copy in as it arrives (step 5), then test and help publish (steps 8–9).
 
 ### Design calls for Teddy to confirm
 - **Company footer placement:** the in-character footer (boilerplate, legal line, disclaimer, "About this project") sits between Day 6 and Day 7, as the end of the "company site." That keeps the closing question as the last thing on the page.
@@ -297,7 +298,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 | 1 | Tue Dec 1 | ~~Pick visual identity, brand names, question, day count~~ ✅ | Teddy |
 | 2 | Tue Dec 1 | ~~Set up project folder + git repo; build the copy template~~ ✅ (commit `a0e5e1f`, pushed) | Claude |
 | 3 | Wed Dec 2 | ~~Prototype the Manifesto section (look, translator, toggle)~~ ✅ built (commit `e2fa005`); Teddy reviewing | Claude, Teddy reviews |
-| 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening) | Teddy |
+| 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening). *In progress: Day 1 letter revised (`f40a5d5`); Days 2–6 not started as of Sun Dec 6.* | Teddy |
 | 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written | Claude |
 | 6 | Fri Dec 4 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
 | 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure | Teddy |
@@ -325,3 +326,5 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Tue Dec 1:** Added the Current Status & Handoff section and this log; synced the repo's outline with the Project copy.
 - **Wed Dec 2:** Decided to place copy into the site by hand instead of using a converter script; the copy deck stays the master.
 - **Wed Dec 2:** Built the Manifesto prototype (`e2fa005`). Sunrise hero, sticky Launch Week menu, Translate switch, hover/tap translator, fine print, Series A slide with a hockey-stick chart, Days 2–6 placeholders, plain-white Day 7 with the closing question, in-character footer, phone layout and a print layout that shows translations inline. Day 1 uses a marked Claude stand-in draft at Teddy's request. Checked at desktop, phone and print. Step 3 ✅ (pending Teddy's review).
+- **Sun Dec 6:** Teddy pushed `e2fa005` and `ed1e68b`.
+- **Sun Dec 6:** Swapped in Teddy's revised founder letter (`f40a5d5`). New lines in paragraphs 2 and 5 and a new "People dislike what they don't understand…" paragraph; buzzwords, translations, benediction, signature and slide unchanged. Copy deck note updated to say which Day 1 copy is still Claude's stand-in. Step 4 started.
