@@ -127,31 +127,31 @@ _Guide: one slide's worth. A headline, a market-size line, a "Why now?" line. Th
 _Guide: the product launch. 5 feature cards built from what can be outsourced (reading, writing, planning, imagining, deciding). 4–6 translations, 2–3 footnotes._
 
 ### Section title
-TODO
+Meet Mindless™
 
 ### Hero line
-TODO
+Thinking, Thought.
 
 ### Hero subline
-TODO
+Mindless™ removes the [[cognitive friction|thinking]] from your day, so you can focus on what matters.^1
 
 ### Feature cards
 _Guide: a short title and one or two sentences each._
 
-1. **TODO** — TODO
-2. **TODO** — TODO
-3. **TODO** — TODO
-4. **TODO** — TODO
-5. **TODO** — TODO
+1. **State-of-the-art literary Digestion.** — Mindless™ uses our state-of-the-art ReadLess literary digestion system to interpret every character you encounter, telling you what you thought about it and skipping the middleman.
+2. **Your Voice, Without the Effort.** — Essays, emails, wedding toasts. Our first-in-class vocal engine MouthFull writes them all in [[your true voice|slight derivation from the mean that we believe suits you]].
+3. **Plans That Make Themselves.** — What do you want in life? We’ll tell you and give you the steps to get there.
+4. **Imagination On-Call.** — Need help finding your next big thing? Phone it in. Mindless™ generates hundreds of [[novel concepts|generic vertically integrated B2B AI SaaS startups]] per second.
+5. **Decisions, Delegated.** — From lunch to your major, Mindless™ chooses for you, so you don’t have to [[deal with life’s difficult questions|have a genuine thought]].^2
 
 ### How it works (three steps)
-1. TODO
-2. TODO
-3. TODO
+1. Install.
+2. Open.
+3. Absolve.
 
 #### Fine print
-1. TODO
-2. TODO
+1. "What matters" is an arbitrary metric determined by Mindless™ and may be updated without notice. (internal weights are not open to public access)
+2. Mindless™ is not responsible for decisions made by Mindless™.
 
 ---
 
