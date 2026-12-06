@@ -7,9 +7,9 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 ## 0. Current Status & Handoff
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
-**Last updated:** Sun Dec 6, 2026 (late morning)
-**Current step:** Build Plan step 4, copy for Days 1–6. Teddy's revised founder letter is in the site (`f40a5d5`). Days 2–6, the Real-or-Satire quotes and the Day 7 unmasking still have no copy, and the project is due tomorrow (Mon Dec 7).
-**Completed:** steps 1–3; step 4 started (Day 1 letter revised by Teddy)
+**Last updated:** Sun Dec 6, 2026 (midday)
+**Current step:** Steps 4–5 in parallel. Teddy is writing Days 2–6 copy (he's committed to finishing all of it); the empty layouts for Days 2–6, including the working Real-or-Satire game, are built (`a1084ba`), so copy drops straight in as Teddy pastes it. Day 7 unmasking and AI-use disclosure still to write. Due tomorrow (Mon Dec 7).
+**Completed:** steps 1–3; step 4 started (Day 1 letter revised by Teddy); step 5 layouts built
 
 ### Where everything lives
 | What | Where |
@@ -18,25 +18,26 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 | Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (private for now) |
 | Copy deck (all site text) | `copy/copy-deck.md`. Teddy writes here, using `[[buzzword\|translation]]` for the translator and `^1` + a numbered **Fine print** list for footnotes |
 | This outline | Two copies, kept identical: `planning/Final Project Outline.md` in the repo **and** `claude/Final Project Outline.md` in the Claude Project |
-| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. Day 1 and the Day 7 plain page are built; Days 2–6 are dashed "Build placeholder" boxes until their copy is written |
+| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. All seven days have layouts. Day 1 has copy; Days 2–6 show bracketed `[placeholders]` (class `ph`, gray italic) where Teddy's copy goes; Day 7 still has one dashed build-placeholder box |
 
 ### Working rules
 - **Update this outline** (both copies) after every commit and every finished step: status block, Build Plan table and Progress Log.
 - **Commit messages:** no Claude session links ever; no "Co-Authored-By: Claude" line unless Teddy explicitly asks in that request.
 - **Commit identity:** Teddy Sturiale <tedsturialejr@gmail.com> (set in the repo's local git config).
-- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `ed1e68b` as of Dec 6.
+- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `ee8187c` as of Dec 6 (midday).
 - **Getting Teddy's copy:** Teddy drafts in a Google Doc on his **wisc.edu** Drive, which is *not* the Drive connected to Claude. He pastes the text into chat (or downloads it as .txt into `PHILOS244`). Text copied from the rendered site arrives without translations and with line breaks after each buzzword; keep the existing translations unless he says otherwise.
 - **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session. **Ask for it before the first commit of a session.** Without it, a commit succeeds but leaves `.git/HEAD.lock` and `.git/objects/maintenance.lock` behind, which break Teddy's next git command until they're removed.
 - **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him. *Exception (Dec 2):* at Teddy's request, Claude drafted a stand-in Day 1 letter and site-wide lines so the prototype shows the tone. They're marked "DRAFT (Claude stand-in, replace)" in the copy deck. If any of that wording survives, the AI-use disclosure has to say so.
 - **Copy goes in by hand (decided Dec 2):** Claude places the copy deck's text into `index.html` by hand, converting `[[buzzword|translation]]` to `<span class="hype" data-tr="translation">buzzword</span>` and `^1` to a fine-print footnote. No converter script, because the site must open by double-clicking `index.html` (browsers block a page from loading a separate local file). **The copy deck is the master:** Teddy edits there first, and Claude carries every change over so the two never disagree.
 - **Swap test for translations:** the Translate switch drops each translation straight into its sentence, so the sentence must still read correctly with the translation in place. Bracket the neighboring word if needed (`[[the event horizon|…]]`). The script capitalizes a translation automatically when the buzzword starts with a capital.
+- **Dropping copy into Days 2–6:** replace each bracketed `.ph` placeholder with Teddy's text **and remove the `ph` class** (it makes text gray and italic). Delete unused optional slots (4th Fear → Fix pair, 4th tier). Move `is-featured` + the "Most popular" badge to the tier Teddy picks. Status pills use `pill--shipped`, `pill--delayed`, `pill--review`. Real-or-Satire cards set `data-answer="real|satire"`; real ones keep the `.rs-source` line with speaker, source, date and link, satire ones don't. Score messages go in the `.game` element's `data-msg-high/mid/low` attributes (thresholds 80% and 50%). Add a footnote ref (`<sup class="fn-ref"><a href="#dN-fn-1" id="dN-ref-1">1</a></sup>`) for each fine-print note. UI microcopy that is Claude's default and Teddy can change: "How it works," "Choose plan," "Most popular," "Internal" stamp, "Status & changelog," "Real"/"Satire," "Correct./Not quite. This one is…," "You scored X/N.," "Play again."
 - **Checking the page:** before committing, Claude screenshots the site in the cloud workspace (Playwright + Chrome) at desktop and phone sizes, with Translate on and off, plus a print-to-PDF. Fonts differ there; on Teddy's Mac headlines render in Didot.
 - **Verify file copies:** when copying a file from the cloud workspace to the Mac, check the checksum (`md5sum`) on both sides before committing. Re-uploading an edited file under the same name once delivered a stale older version; uploading under a fresh filename fixed it.
 
 ### Next actions
-1. **Teddy:** push `f40a5d5`. Send any further Day 1 changes (section title, founder name, translations, slide, fine print are still Claude's stand-in) and any design changes from reviewing the prototype.
-2. **Teddy:** write copy for Days 2–6, the Day 7 unmasking and the AI-use disclosure, and pick and verify the Real-or-Satire quotes. Paste each piece as it's done.
-3. **Claude:** build each day's layout and drop the copy in as it arrives (step 5), then test and help publish (steps 8–9).
+1. **Teddy:** push `a1084ba`. Paste copy for Days 2–6 one day per message (checklist sent in chat Dec 6; it matches the copy deck template), plus Day 7 and the AI-use disclosure. Pick and verify the Real-or-Satire quotes. Say whether to keep or replace the site-wide stand-ins (tagline, waitlist button, footer boilerplate, legal line).
+2. **Claude:** as each day arrives, put it in the copy deck, drop it into `index.html` (see "Dropping copy into Days 2–6"), run the swap test, check desktop/phone/print, commit, update this outline.
+3. **Then:** build the Day 7 page from Teddy's text, final test (step 8), decide hosting and publish, zip backup (step 9).
 
 ### Design calls for Teddy to confirm
 - **Company footer placement:** the in-character footer (boilerplate, legal line, disclaimer, "About this project") sits between Day 6 and Day 7, as the end of the "company site." That keeps the closing question as the last thing on the page.
@@ -299,7 +300,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 | 2 | Tue Dec 1 | ~~Set up project folder + git repo; build the copy template~~ ✅ (commit `a0e5e1f`, pushed) | Claude |
 | 3 | Wed Dec 2 | ~~Prototype the Manifesto section (look, translator, toggle)~~ ✅ built (commit `e2fa005`); Teddy reviewing | Claude, Teddy reviews |
 | 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening). *In progress: Day 1 letter revised (`f40a5d5`); Days 2–6 not started as of Sun Dec 6.* | Teddy |
-| 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written | Claude |
+| 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written. *Layouts for Days 2–6 built with placeholders (`a1084ba`); copy goes in as it arrives.* | Claude |
 | 6 | Fri Dec 4 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
 | 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure | Teddy |
 | 8 | Sun Dec 6 | Test on desktop, phone and print-to-PDF; revise | Both |
@@ -328,3 +329,5 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Wed Dec 2:** Built the Manifesto prototype (`e2fa005`). Sunrise hero, sticky Launch Week menu, Translate switch, hover/tap translator, fine print, Series A slide with a hockey-stick chart, Days 2–6 placeholders, plain-white Day 7 with the closing question, in-character footer, phone layout and a print layout that shows translations inline. Day 1 uses a marked Claude stand-in draft at Teddy's request. Checked at desktop, phone and print. Step 3 ✅ (pending Teddy's review).
 - **Sun Dec 6:** Teddy pushed `e2fa005` and `ed1e68b`.
 - **Sun Dec 6:** Swapped in Teddy's revised founder letter (`f40a5d5`). New lines in paragraphs 2 and 5 and a new "People dislike what they don't understand…" paragraph; buzzwords, translations, benediction, signature and slide unchanged. Copy deck note updated to say which Day 1 copy is still Claude's stand-in. Step 4 started.
+- **Sun Dec 6:** Teddy pushed through `ee8187c` and confirmed he'll finish all of Days 2–7. Sent him the copy checklist for Days 2–6.
+- **Sun Dec 6:** Built the Days 2–6 layouts with bracketed placeholders (`a1084ba`). Day 2 product hero, feature cards and how-it-works steps; Day 3 Fear → Fix pairs; Day 4 pricing tiers (featured tier with badge) and testimonials with initial avatars; Day 5 leaked memo as an email card and a status page with colored pills; Day 6 Real-or-Satire game with live score, verdicts, sources, final score message and Play again. Checked desktop, phone (no sideways overflow) and the game logic end to end.
