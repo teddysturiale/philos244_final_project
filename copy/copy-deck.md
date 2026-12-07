@@ -240,26 +240,39 @@ Tiers of Devotion
 _Guide: the first crack in the facade. The company is still in character and doesn't realize how bad it looks._
 
 ### Section title
-TODO
+Eating Where We Build
 
 ### Leaked memo
-- **From:** TODO
-- **To:** TODO
-- **Subject:** TODO
-- **Body (~100–150 words):**
+- **From:** Julian Vale, Founder & Chief Visionary Officer
+- **To:** All Staff (Do Not Forward)
+- **Subject:** Re: Re: Re: Launch Week talking points
+- **Body:**
 
-TODO
+Team,
 
-### Status page / changelog
-_Guide: 4–6 entries. Superintelligence keeps slipping; tiny fixes announced as breakthroughs._
+Incredible energy this week. A few reminders before the press cycle.
 
-1. **Date:** TODO · **Entry:** TODO
-2. **Date:** TODO · **Entry:** TODO
-3. **Date:** TODO · **Entry:** TODO
-4. **Date:** TODO · **Entry:** TODO
+When customers ask how Mindless™ thinks, the answer is "[[our groundbreaking proprietary reasoning|on-call software engineers and the night shift]]." Kevin's team has been heroic, but going forward, please refer to them as our [[human-information-infusion layer|people pretending to be the product]].
+
+We are not behind schedule. We are experiencing a [[temporary capability gap|product that doesn’t have sufficient technology to be created yet]]. Superintelligence remains on track for next quarter. If asked which quarter, say "the next one."
+
+Finally, please stop letting users see the typing indicator while Mindless™ is "thinking." It is too slow to be a machine.
+
+[[We're just getting started.|We are pre-product and haven't started.]]
+
+Julian
+
+### Status page / changelog (newest first)
+
+1. **Date:** Dec 1 · **Status:** Delayed · **Entry:** Superintelligence moved to Q1 2027. We've never been closer.^1
+2. **Date:** Nov 18 · **Status:** Shipped · **Entry:** Breakthrough: Mindless™ can now tell what day it is (most days. When compute is readily available. And engineers are available to hand-type responses).
+3. **Date:** Nov 4 · **Status:** Shipped · **Entry:** Dark mode. Step away from the comfort of light and step into the black abyss of the universe of the unknown. A historic leap for humankind.
+4. **Date:** Oct 21 · **Status:** Under review · **Entry:** Reports that Mindless™ only responds between 9 and 5 are under review.
+5. **Date:** Oct 1 · **Status:** Delayed · **Entry:** Superintelligence moved to Q4 2026. Researchers report strong vibes.
+6. **Date:** Sep 2 · **Status:** Delayed · **Entry:** Superintelligence moved to Q3 2026. Timeline remains inevitable.
 
 #### Fine print
-1. TODO
+1. Delivery dates are forward-looking estimates, revised quarterly in perpetuity. Past delays are not indicative of future delays, which are expected.
 
 ---
 

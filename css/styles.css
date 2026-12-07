@@ -1053,7 +1053,7 @@ body.translated .hype { text-decoration: none; }
   font-size: 14px;
 }
 .memo-meta div { display: flex; gap: 10px; margin-bottom: 4px; }
-.memo-meta dt { width: 62px; color: #8a8478; }
+.memo-meta dt { flex: none; width: 68px; color: #8a8478; }
 .memo-meta dd { margin: 0; font-weight: 500; }
 .memo-body {
   padding: 20px 26px 0;
@@ -1062,6 +1062,11 @@ body.translated .hype { text-decoration: none; }
 }
 .memo-body p { margin: 0 0 1em; }
 .memo .ph { color: #8a8478 !important; }
+.memo-meta { padding-right: 140px; }
+.memo-sign { font-style: italic; }
+/* Translator inside the light memo card */
+.memo .hype { text-decoration-color: rgba(184, 50, 58, 0.55); }
+body.translated .memo .hype-tr { background: #f2c48a; color: #1d1b22; }
 
 .status {
   padding: 26px 26px 10px;
@@ -1219,6 +1224,7 @@ body.translated .hype { text-decoration: none; }
   .tiers { grid-template-columns: 1fr; }
   .rs-cards { grid-template-columns: 1fr; }
   .memo, .js .memo.reveal.is-visible { transform: none; }
+  .memo-meta { padding-right: 26px; padding-top: 52px; }
 }
 
 /* ---------- Days 2–6 · print ---------- */
