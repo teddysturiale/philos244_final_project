@@ -8,8 +8,8 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
 **Last updated:** Mon Dec 7, 2026 (midday)
-**Current step:** Steps 4–5 in parallel. Day 3 copy is in (`87538e4`). Days 4–6 still show placeholders and drop in as Teddy pastes them; Day 7 unmasking, AI-use disclosure and hosting still to do. **Due today (Mon Dec 7).**
-**Completed:** steps 1–3; step 4 in progress (Days 1–3 done); step 5 layouts built
+**Current step:** Steps 4–5 in parallel. Day 4 copy is in (`d3838ec`). Days 5–6 still show placeholders and drop in as Teddy pastes them; Day 7 unmasking, AI-use disclosure and hosting still to do. **Due today (Mon Dec 7).**
+**Completed:** steps 1–3; step 4 in progress (Days 1–4 done); step 5 layouts built
 
 ### Where everything lives
 | What | Where |
@@ -18,13 +18,13 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 | Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (private for now) |
 | Copy deck (all site text) | `copy/copy-deck.md`. Teddy writes here, using `[[buzzword\|translation]]` for the translator and `^1` + a numbered **Fine print** list for footnotes |
 | This outline | Two copies, kept identical: `planning/Final Project Outline.md` in the repo **and** `claude/Final Project Outline.md` in the Claude Project |
-| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. All seven days have layouts. Days 1–3 have copy; Days 4–6 show bracketed `[placeholders]` (class `ph`, gray italic) where Teddy's copy goes; Day 7 still has one dashed build-placeholder box |
+| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. All seven days have layouts. Days 1–4 have copy; Days 5–6 show bracketed `[placeholders]` (class `ph`, gray italic) where Teddy's copy goes; Day 7 still has one dashed build-placeholder box |
 
 ### Working rules
 - **Update this outline** (both copies) after every commit and every finished step: status block, Build Plan table and Progress Log.
 - **Commit messages:** no Claude session links ever; no "Co-Authored-By: Claude" line unless Teddy explicitly asks in that request.
 - **Commit identity:** Teddy Sturiale <tedsturialejr@gmail.com> (set in the repo's local git config).
-- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `c86f777` as of Dec 7 (noon).
+- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `6a936ae` as of Dec 7 (12:18).
 - **Getting Teddy's copy:** Teddy drafts in a Google Doc on his **wisc.edu** Drive, which is *not* the Drive connected to Claude. He pastes the text into chat (or downloads it as .txt into `PHILOS244`). Text copied from the rendered site arrives without translations and with line breaks after each buzzword; keep the existing translations unless he says otherwise.
 - **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session. **Ask for it before the first commit of a session.** Without it, a commit succeeds but leaves `.git/HEAD.lock` and `.git/objects/maintenance.lock` behind, which break Teddy's next git command until they're removed.
 - **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him. *Exception (Dec 2):* at Teddy's request, Claude drafted a stand-in Day 1 letter and site-wide lines so the prototype shows the tone. They're marked "DRAFT (Claude stand-in, replace)" in the copy deck. If any of that wording survives, the AI-use disclosure has to say so.
@@ -35,7 +35,7 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 - **Verify file copies:** when copying a file from the cloud workspace to the Mac, check the checksum (`md5sum`) on both sides before committing. Re-uploading an edited file under the same name once delivered a stale older version; uploading under a fresh filename fixed it.
 
 ### Next actions
-1. **Teddy:** push the latest commits. Paste copy for Days 4–6 one day per message (checklist sent in chat Dec 6; it matches the copy deck template), plus Day 7 and the AI-use disclosure. Pick and verify the Real-or-Satire quotes. Say whether to keep or replace the site-wide stand-ins (tagline, waitlist button, footer boilerplate, legal line).
+1. **Teddy:** push the latest commits. Paste copy for Days 5–6 one day per message (checklist sent in chat Dec 6; it matches the copy deck template), plus Day 7 and the AI-use disclosure. Pick and verify the Real-or-Satire quotes. Say whether to keep or replace the site-wide stand-ins (tagline, waitlist button, footer boilerplate, legal line).
 2. **Claude:** as each day arrives, put it in the copy deck, drop it into `index.html` (see "Dropping copy into Days 2–6"), run the swap test, check desktop/phone/print, commit, update this outline.
 3. **Then:** build the Day 7 page from Teddy's text, final test (step 8), decide hosting and publish, zip backup (step 9).
 
@@ -299,7 +299,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 | 1 | Tue Dec 1 | ~~Pick visual identity, brand names, question, day count~~ ✅ | Teddy |
 | 2 | Tue Dec 1 | ~~Set up project folder + git repo; build the copy template~~ ✅ (commit `a0e5e1f`, pushed) | Claude |
 | 3 | Wed Dec 2 | ~~Prototype the Manifesto section (look, translator, toggle)~~ ✅ built (commit `e2fa005`); Teddy reviewing | Claude, Teddy reviews |
-| 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening). *In progress: Day 1 letter revised (`f40a5d5`); Day 2 done (`19c60a3`); Day 3 done (`87538e4`); Days 4–6 to go.* | Teddy |
+| 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening). *In progress: Day 1 letter revised (`f40a5d5`); Day 2 done (`19c60a3`); Day 3 done (`87538e4`); Day 4 done (`d3838ec`); Days 5–6 to go.* | Teddy |
 | 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written. *Layouts for Days 2–6 built with placeholders (`a1084ba`); copy goes in as it arrives.* | Claude |
 | 6 | Fri Dec 4 | Pick and verify Real-or-Satire quotes against primary sources | Teddy |
 | 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure | Teddy |
@@ -336,3 +336,4 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Sun Dec 6:** Gave Teddy example Day 3 lines in chat at his request.
 - **Mon Dec 7:** Teddy pushed through `c86f777`. Added Teddy's Day 3 copy (`87538e4`): title "A Fortress from the Fears of the Future," three Fear → Fix pairs (4th optional pair removed), 1 translation ("left behind"), fine print 1 attached to the first fear (Teddy's note had no marker). Fixed the typo "will replacing" → "will replace." Flagged to Teddy: pair 2's fix "sharper than yours" no longer has a noun to refer to now that the fear says "your job."
 - **Mon Dec 7:** At Teddy's request, changed pair 2's fix to "Mindless™ is sharper than you."
+- **Mon Dec 7:** Gave Teddy a polished example set for Day 4 at his request; Teddy kept most of it and revised several lines. Added Day 4 (`d3838ec`): "Tiers of Devotion," four tiers (Seeker / Believer / Devoted, most popular / Inevitable, priced "Your undivided attention, billed in perpetuity"), four fictional testimonials with initial avatars, 3 translations, 4 fine-print notes. Added `.tier-price--text` for the long text price. Flagged to Teddy: the "Combats Alzheimer's" line may read as making light of dementia (his call).
