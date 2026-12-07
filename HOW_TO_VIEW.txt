@@ -1,0 +1,49 @@
+INEVITABLE, INC. — How to view this project
+Theodore Sturiale · PHILOS 244 · Fall 2026 · Public Philosophy Final Project
+
+This is a single-page satirical website: a fictional AI startup's "Launch Week."
+Days 1–6 are the campaign. Day 7 drops the act and explains the project, with
+sources, the AI-use disclosure and a contribution statement at the bottom.
+
+You can open it either of two ways. Both show the same site.
+
+
+OPTION 1 — LIVE LINK (easiest)
+--------------------------------
+Open this address in any web browser:
+
+    https://teddysturiale.github.io/philos244_final_project/
+
+
+OPTION 2 — ZIP FILE (works offline)
+------------------------------------
+1. Download Sturiale_PHILOS244_Final_Inevitable_Inc.zip.
+2. Unzip it first.
+     Mac:     double-click the zip file.
+     Windows: right-click the zip file > "Extract All…" > Extract.
+   (Please don't open index.html from inside the zip without extracting it.
+   The page will load without its styling.)
+3. Open the folder "Inevitable_Inc_Site" and double-click index.html.
+   It opens in your default browser (Chrome, Safari, Firefox or Edge).
+   No internet connection is needed, except to follow the source links.
+
+If the page looks like plain unstyled text, the css and js folders have been
+separated from index.html. Keep all three together in the same folder.
+
+
+HOW TO READ THE SITE
+--------------------
+- Day menu (top of the page): jump to any of the seven days, or just scroll
+  straight through.
+- "Translate" switch (top right): flips every underlined buzzword on the page
+  into plain English at once. Flip it again to switch back.
+- Dotted-underlined words: hover over one (or tap it on a phone) to see its
+  translation.
+- Small asterisks (*1, *2…): fine print, listed at the bottom of each day.
+- Day 6: an interactive Real-or-Satire game. Click "Real" or "Satire" on each
+  card to see the answer and, for real quotes, the source.
+- Day 7: the sincere explanation of the project, its argument and its sources.
+- Printing or saving as PDF shows every translation inline in brackets.
+
+Inevitable, Inc. and Mindless™ are fictional. The site is satire and is not
+affiliated with any real company or product.
