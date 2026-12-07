@@ -216,7 +216,7 @@ Tiers of Devotion
 - Features:
   - Everything in Devoted
   - [[Enterprise-grade|Expensive]] surrender of free will
-  - Combats Alzheimer’s: Mindless™ remembers your life so you don't have to!
+  - Never forget a thing: Mindless™ remembers your life so you don't have to!
   - A reserved seat in the future^2
   - Renews automatically^3
 
