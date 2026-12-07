@@ -7,15 +7,16 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 ## 0. Current Status & Handoff
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
-**Last updated:** Mon Dec 7, 2026 (about 4:15 pm)
-**Current step:** Site content complete (`cc31368`); zip backup and grader instructions made (`454de64`). Left: keep/replace the site-wide stand-ins (if changed, rebuild the zip), make the repo public + GitHub Pages, final check of the live link, submit link + zip. **Due today (Mon Dec 7).**
+**Last updated:** Mon Dec 7, 2026 (about 4:50 pm)
+**Current step:** Site content complete (`cc31368`); zip backup and grader instructions made (`454de64`). Site is live at https://teddysturiale.github.io/philos244_final_project/ and verified. Left: Teddy uploads the zip and HOW_TO_VIEW.txt to Canvas with the live link in the comment. **Due today (Mon Dec 7).**
 **Completed:** steps 1–3; step 4 done (Days 1–6); step 5 done; step 6 done (real quotes verified); step 7 done
 
 ### Where everything lives
 | What | Where |
 |---|---|
 | Project folder (on Teddy's Mac) | `~/Documents/PHILOS244/philos244_final_project/` (in a device shell: `$HOME/mnt/PHILOS244/philos244_final_project`) |
-| Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (private for now) |
+| Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (public since Dec 7) |
+| Live site | https://teddysturiale.github.io/philos244_final_project/ (GitHub Pages from `main` / root) |
 | Copy deck (all site text) | `copy/copy-deck.md`. Teddy writes here, using `[[buzzword\|translation]]` for the translator and `^1` + a numbered **Fine print** list for footnotes |
 | This outline | Two copies, kept identical: `planning/Final Project Outline.md` in the repo **and** `claude/Final Project Outline.md` in the Claude Project |
 | Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. All seven days have layouts. All seven days have copy, and the Day 7 colophon has the sources, AI-use disclosure, contribution statement and author line. No placeholders left |
@@ -349,3 +350,4 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Mon Dec 7:** Teddy revised the disclosure: removed the founding-letter-only-proofread and "every line written by me" claims, rewrote the help sentence as "I used Claude to draft example copy, iterate on my work, maintain consistent tonality, and check my grammar," dropped the founder-quotes self-credit, and added "Claude also found and verified the real founder quotes used on Day 6." Put the disclosure and contribution statement (typo "ahve" fixed) on the page under the sources (`cc31368`). No placeholders left anywhere on the site.
 - **Mon Dec 7:** Made the submission backup `PHILOS244/Sturiale_PHILOS244_Final_Inevitable_Inc.zip` (outside the repo; `*.zip` is gitignored) with `git archive` from `cc31368`: `Inevitable_Inc_Site/` with index.html, css/, js/, README.md. Checksums match the repo; the unzipped copy opens offline with styles, starfield, Translate and all seven days working. Rebuild it if any site file changes.
 - **Mon Dec 7:** Added `HOW_TO_VIEW.txt` for the grader (`454de64`): the live link (expected https://teddysturiale.github.io/philos244_final_project/, to confirm once Pages is on), unzip steps for Mac and Windows, how to open index.html offline, a troubleshooting note, and how to read the site (day menu, Translate switch, hover translations, fine print, Day 6 game, Day 7). Rebuilt the zip with it inside (checksums match), and put a standalone copy next to the zip as `PHILOS244/Sturiale_PHILOS244_HOW_TO_VIEW.txt` so it can be uploaded alongside. **To rebuild the zip:** from the repo, `git archive --format=zip --prefix=Inevitable_Inc_Site/ -o ../Sturiale_PHILOS244_Final_Inevitable_Inc.zip HEAD index.html css js README.md HOW_TO_VIEW.txt`.
+- **Mon Dec 7:** Teddy made the repo public and turned on GitHub Pages. The site is live at https://teddysturiale.github.io/philos244_final_project/ (the address in HOW_TO_VIEW.txt, so the zip needs no rebuild). Friends opened it on an iPhone and a MacBook. Claude fetched the live page and confirmed the final version: all seven day titles, the Day 7 AI-use disclosure and contribution statement, no placeholder text. Steps 8–9 ✅. Remaining: Canvas submission (zip + HOW_TO_VIEW.txt + link).
