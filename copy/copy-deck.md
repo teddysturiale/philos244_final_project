@@ -240,7 +240,7 @@ Tiers of Devotion
 _Guide: the first crack in the facade. The company is still in character and doesn't realize how bad it looks._
 
 ### Section title
-Eating Where We Build
+Move Fast and Break Promises
 
 ### Leaked memo
 - **From:** Julian Vale, Founder & Chief Visionary Officer
