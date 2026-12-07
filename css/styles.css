@@ -611,6 +611,8 @@ body.translated .hype { text-decoration: none; }
 }
 .colophon h3 { margin-top: 0; }
 .colophon-sources { margin: 0 0 32px; padding-left: 1.3em; }
+.colophon h3 + p, .colophon p + h3 { margin-top: 0; }
+.colophon > h3:not(:first-child) { margin-top: 28px; }
 .colophon-sources li { margin-bottom: 6px; }
 .colophon a { color: #333; word-break: break-word; }
 .colophon .build-placeholder { margin: 0 0 24px; }
