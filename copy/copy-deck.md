@@ -160,20 +160,18 @@ _Guide: a short title and one or two sentences each._
 _Guide: Fear → Fix pairs. Prophecy (damnation) on the left, Mindless™ (salvation) on the right. Punchy. Light on translations._
 
 ### Section title
-TODO
+A Fortress from the Fears of the Future
 
 ### Pairs
-1. **Fear:** TODO
-   **Fix:** TODO
-2. **Fear:** TODO
-   **Fix:** TODO
-3. **Fear:** TODO
-   **Fix:** TODO
-4. **Fear (optional):** TODO
-   **Fix (optional):** TODO
+1. **Fear:** AI is on course to take over the world.^1
+   **Fix:** Rent world-conquering technology without world-conquering effort.
+2. **Fear:** AI is advancing so fast it will replace your job.
+   **Fix:** Mindless™ is sharper than yours. Submit yourself to an AI capable of what you are not.
+3. **Fear:** Late adopters will be [[left behind|without a subscription]].
+   **Fix:** Those who subscribe will be carried.
 
 #### Fine print
-1. TODO
+1. Forecasts are provided for fearmongering purposes only. Inevitable, Inc. holds a financial interest in every future described.
 
 ---
 
