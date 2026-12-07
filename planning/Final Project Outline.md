@@ -8,7 +8,7 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
 **Last updated:** Mon Dec 7, 2026 (about 4:15 pm)
-**Current step:** Site content complete, including the AI-use disclosure (`cc31368`). Left: keep/replace the site-wide stand-ins, final test, publish on GitHub Pages, zip backup, submit. **Due today (Mon Dec 7).**
+**Current step:** Site content complete (`cc31368`); zip backup made. Left: keep/replace the site-wide stand-ins (if changed, rebuild the zip), make the repo public + GitHub Pages, final check of the live link, submit link + zip. **Due today (Mon Dec 7).**
 **Completed:** steps 1–3; step 4 done (Days 1–6); step 5 done; step 6 done (real quotes verified); step 7 done
 
 ### Where everything lives
@@ -304,7 +304,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 | 6 | Fri Dec 4 | ~~Pick and verify Real-or-Satire quotes against primary sources~~ ✅ (`5b6046b`; Claude pulled and verified, Teddy chose) | Teddy |
 | 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure. *Unmasking done (`9b9d1ec`); disclosure done (`cc31368`).* ✅ | Teddy |
 | 8 | Sun Dec 6 | Test on desktop, phone and print-to-PDF; revise | Both |
-| 9 | Sun Dec 6 | Decide hosting, publish, make zip backup | Teddy (Claude helps) |
+| 9 | Sun Dec 6 | Decide hosting, publish, make zip backup. *Hosting: GitHub Pages (Teddy's choice). Zip done: `PHILOS244/Sturiale_PHILOS244_Final_Inevitable_Inc.zip`.* | Teddy (Claude helps) |
 | 10 | Mon Dec 7 | Buffer for last fixes; submit link + zip + disclosure | Teddy |
 
 ---
@@ -314,7 +314,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - [x] Audience question: "When a company tells you the future won't need your thinking, ask who's selling the replacement."
 - [x] Visual identity: "Sunrise over the event horizon"
 - [x] Day count: Days 1–6 campaign + Day 7 unmasking (Day 5 "Behind the Curtain" added to fill the week)
-- [ ] Hosting: GitHub Pages or Netlify (decide Sun Dec 6). Git history is kept from the start either way.
+- [x] Hosting: GitHub Pages (decided Dec 7). Before going public: 2FA on the GitHub account, check collaborators, ruleset on `main` blocking force pushes and deletion, optional features off, leave Actions on. Teddy knows commits show his gmail and that planning/copy files become public.
 - [x] Due date: Monday, Dec 7
 
 ---
@@ -347,3 +347,4 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Mon Dec 7:** Did **not** put Teddy's AI-use disclosure or contribution statement on the page. His draft said "Every line of text on this landing page was written by me, with proofreading done by Claude," and described the founder letter as only proofread and the founder quotes as pulled by him. That isn't accurate: Claude drafted the Day 1 stand-in (title, founder name, slide, translations, fine print, much of the letter), the site-wide lines, the example sets for Days 2–5 that Teddy largely kept, the Day 6 title/intro/score messages/reveal notes and two satire lines, and found and verified the real quotes. Told Teddy plainly and asked for a corrected version; a dashed placeholder holds the spot.
 - **Mon Dec 7:** Teddy added his disclosure to the copy deck himself, without the "every line was written by me" statement, and asked Claude to commit it (`42bfd31`). Two lines still don't match what happened (the founding letter described as only proofread; founder quotes described as pulled by Teddy). Claude proposed minimal corrections. The site page still shows the pending placeholder; the disclosure goes on the page once Teddy settles the wording.
 - **Mon Dec 7:** Teddy revised the disclosure: removed the founding-letter-only-proofread and "every line written by me" claims, rewrote the help sentence as "I used Claude to draft example copy, iterate on my work, maintain consistent tonality, and check my grammar," dropped the founder-quotes self-credit, and added "Claude also found and verified the real founder quotes used on Day 6." Put the disclosure and contribution statement (typo "ahve" fixed) on the page under the sources (`cc31368`). No placeholders left anywhere on the site.
+- **Mon Dec 7:** Made the submission backup `PHILOS244/Sturiale_PHILOS244_Final_Inevitable_Inc.zip` (outside the repo; `*.zip` is gitignored) with `git archive` from `cc31368`: `Inevitable_Inc_Site/` with index.html, css/, js/, README.md. Checksums match the repo; the unzipped copy opens offline with styles, starfield, Translate and all seven days working. Rebuild it if any site file changes.
