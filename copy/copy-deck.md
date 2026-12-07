@@ -278,7 +278,7 @@ Julian
 
 ## Day 6 — Real or Satire?
 
-_Real quotes verified word for word against the primary sources on Dec 7, 2026. Keep the Amodei caveat and the Builder.ai context with their cards._
+_Real quotes verified word for word against the primary sources on Dec 7, 2026. Keep the Amodei caveat and the Builder.ai context with their cards. Card order is hand-mixed so real and satire don't sit in fixed columns; keep it that way if cards change._
 
 ### Section title
 Prophet or Parody?
@@ -290,14 +290,14 @@ Half of these were said by real AI leaders. Half were written for this site. Can
 | # | Quote | Real or Satire | Reveal line (and context note) | Link |
 |---|---|---|---|---|
 | 1 | We are past the event horizon; the takeoff has started. | Real | Sam Altman, “The Gentle Singularity,” June 10, 2025 | https://blog.samaltman.com/the-gentle-singularity |
-| 2 | The human mind is frail in comparison to the potential cognition of this technology. | Satire | Written for this site. |  |
-| 3 | Developing superintelligence is now in sight. | Real | Mark Zuckerberg, “Personal Superintelligence,” July 30, 2025 | https://www.meta.com/superintelligence/ |
-| 4 | Humanity’s greatest bottleneck has always been our bodies’ limits. | Satire | Written for this site. |  |
-| 5 | Our vision is that you order an app, like you would a pizza. | Real | Builder.ai, “How AI and humans work together to build your app” (company website) — Builder.ai filed for bankruptcy in May 2025 amid reports that much of its “AI” work was done by human engineers. Its founder disputes that account. | https://www.builder.ai/under-the-hood |
-| 6 | The next billion users won’t search, read, or decide. They’ll simply ask. | Satire | Written for this site. |  |
-| 7 | We could summarize this as a ‘country of geniuses in a datacenter’. | Real | Dario Amodei, “Machines of Loving Grace,” October 2024 — He writes that this could arrive as early as 2026, but that it might take much longer. | https://www.darioamodei.com/essay/machines-of-loving-grace |
-| 8 | We believe every person deserves a mind that’s better than theirs. | Satire | Written for this site. |  |
-| 9 | With superintelligence, we can do anything else. | Real | Sam Altman, “Reflections,” January 2025 | https://blog.samaltman.com/reflections |
+| 2 | Developing superintelligence is now in sight. | Real | Mark Zuckerberg, “Personal Superintelligence,” July 30, 2025 | https://www.meta.com/superintelligence/ |
+| 3 | The human mind is frail in comparison to the potential cognition of this technology. | Satire | Written for this site. |  |
+| 4 | With superintelligence, we can do anything else. | Real | Sam Altman, “Reflections,” January 2025 | https://blog.samaltman.com/reflections |
+| 5 | Humanity’s greatest bottleneck has always been our bodies’ limits. | Satire | Written for this site. |  |
+| 6 | We believe every person deserves a mind that’s better than theirs. | Satire | Written for this site. |  |
+| 7 | Our vision is that you order an app, like you would a pizza. | Real | Builder.ai, “How AI and humans work together to build your app” (company website) — Builder.ai filed for bankruptcy in May 2025 amid reports that much of its “AI” work was done by human engineers. Its founder disputes that account. | https://www.builder.ai/under-the-hood |
+| 8 | The next billion users won’t search, read, or decide. They’ll simply ask. | Satire | Written for this site. |  |
+| 9 | We could summarize this as a ‘country of geniuses in a datacenter’. | Real | Dario Amodei, “Machines of Loving Grace,” October 2024 — He writes that this could arrive as early as 2026, but that it might take much longer. | https://www.darioamodei.com/essay/machines-of-loving-grace |
 | 10 | Thinking was always a means to an end. We’re delivering the end. | Satire | Written for this site. |  |
 
 ### Score messages
