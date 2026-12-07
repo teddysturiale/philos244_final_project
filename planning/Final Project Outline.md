@@ -7,9 +7,9 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 ## 0. Current Status & Handoff
 *This section is kept up to date after every commit and every finished build step, so a new Claude session can pick up from here. Read it first.*
 
-**Last updated:** Mon Dec 7, 2026 (early afternoon)
-**Current step:** Days 1–6 all have copy (Day 6 `5b6046b`). Left: Day 7 unmasking and AI-use disclosure (Teddy writes), keep/replace the site-wide stand-ins, final test, hosting. **Due today (Mon Dec 7).**
-**Completed:** steps 1–3; step 4 done (Days 1–6); step 5 done except Day 7; step 6 done (real quotes verified)
+**Last updated:** Mon Dec 7, 2026 (late afternoon)
+**Current step:** All seven days have copy (Day 7 `9b9d1ec`). Left: Teddy's corrected AI-use disclosure and contribution statement (placeholder on the page), keep/replace the site-wide stand-ins, final test, hosting. **Due today (Mon Dec 7).**
+**Completed:** steps 1–3; step 4 done (Days 1–6); step 5 done; step 6 done (real quotes verified); step 7 done except the disclosure
 
 ### Where everything lives
 | What | Where |
@@ -18,13 +18,13 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 | Git repo | Same folder, branch `main`. Remote `origin` = `github.com/teddysturiale/philos244_final_project` (private for now) |
 | Copy deck (all site text) | `copy/copy-deck.md`. Teddy writes here, using `[[buzzword\|translation]]` for the translator and `^1` + a numbered **Fine print** list for footnotes |
 | This outline | Two copies, kept identical: `planning/Final Project Outline.md` in the repo **and** `claude/Final Project Outline.md` in the Claude Project |
-| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. All seven days have layouts. Days 1–6 have copy (no `.ph` placeholders left); Day 7 still has one dashed build-placeholder box |
+| Site files | `index.html`, `css/styles.css`, `js/main.js` in the project folder. All seven days have layouts. All seven days have copy. The only placeholder left is the dashed "AI-use disclosure and contribution statement · pending" box in the Day 7 colophon |
 
 ### Working rules
 - **Update this outline** (both copies) after every commit and every finished step: status block, Build Plan table and Progress Log.
 - **Commit messages:** no Claude session links ever; no "Co-Authored-By: Claude" line unless Teddy explicitly asks in that request.
 - **Commit identity:** Teddy Sturiale <tedsturialejr@gmail.com> (set in the repo's local git config).
-- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `04ea8ec` as of Dec 7 (early afternoon).
+- **Pushing:** Claude commits locally; Teddy pushes from his Mac (the device shell can't sign in to GitHub). Pushed through `75db74b` as of Dec 7 (late afternoon).
 - **Getting Teddy's copy:** Teddy drafts in a Google Doc on his **wisc.edu** Drive, which is *not* the Drive connected to Claude. He pastes the text into chat (or downloads it as .txt into `PHILOS244`). Text copied from the rendered site arrives without translations and with line breaks after each buzzword; keep the existing translations unless he says otherwise.
 - **Deleting files:** the device shell needs Teddy's approval to delete files in PHILOS244 (git needs it for lock files); it's granted per session. **Ask for it before the first commit of a session.** Without it, a commit succeeds but leaves `.git/HEAD.lock` and `.git/objects/maintenance.lock` behind, which break Teddy's next git command until they're removed.
 - **Division of labor:** Teddy writes all copy, jokes, translations and design calls; Claude builds layout, mechanics and drops the copy in. Don't write the satire for him. *Exception (Dec 2):* at Teddy's request, Claude drafted a stand-in Day 1 letter and site-wide lines so the prototype shows the tone. They're marked "DRAFT (Claude stand-in, replace)" in the copy deck. If any of that wording survives, the AI-use disclosure has to say so.
@@ -35,7 +35,7 @@ PHILOS 244 · Public Philosophy Final Project · **Solo** · Format: satirical w
 - **Verify file copies:** when copying a file from the cloud workspace to the Mac, check the checksum (`md5sum`) on both sides before committing. Re-uploading an edited file under the same name once delivered a stale older version; uploading under a fresh filename fixed it.
 
 ### Next actions
-1. **Teddy:** push the latest commits. Write and paste Day 7 (what this was, the prophecy and the product, why it matters, the fair point, sources) and the AI-use disclosure. Say whether to keep or replace the site-wide stand-ins (tagline, waitlist button, footer boilerplate, legal line).
+1. **Teddy:** push the latest commits. Send a corrected AI-use disclosure and contribution statement (his first draft said every line was his with Claude only proofreading, which isn't accurate; see Progress Log). Say whether to keep or replace the site-wide stand-ins (tagline, waitlist button, footer boilerplate, legal line). Optionally: trim Day 7 toward 300–400 words (now ~510), and either use Browne & Watzl in the text or drop it from Sources.
 2. **Claude:** as each day arrives, put it in the copy deck, drop it into `index.html` (see "Dropping copy into Days 2–6"), run the swap test, check desktop/phone/print, commit, update this outline.
 3. **Then:** build the Day 7 page from Teddy's text, final test (step 8), decide hosting and publish, zip backup (step 9).
 
@@ -302,7 +302,7 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 | 4 | Wed Dec 2 – Fri Dec 4 | Write copy for Days 1–6 in the template (about two days per evening). *In progress: Day 1 letter revised (`f40a5d5`); Day 2 done (`19c60a3`); Day 3 done (`87538e4`); Day 4 done (`d3838ec`); Day 5 done (`58e36cb`); Day 6 done (`5b6046b`). ✅* | Teddy |
 | 5 | Thu Dec 3 – Sat Dec 5 | Build the full site and drop the copy in as each day is written. *Layouts for Days 2–6 built with placeholders (`a1084ba`); copy goes in as it arrives.* | Claude |
 | 6 | Fri Dec 4 | ~~Pick and verify Real-or-Satire quotes against primary sources~~ ✅ (`5b6046b`; Claude pulled and verified, Teddy chose) | Teddy |
-| 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure | Teddy |
+| 7 | Sat Dec 5 | Write the Day 7 unmasking and AI-use disclosure. *Unmasking done (`9b9d1ec`); disclosure pending Teddy's corrected version.* | Teddy |
 | 8 | Sun Dec 6 | Test on desktop, phone and print-to-PDF; revise | Both |
 | 9 | Sun Dec 6 | Decide hosting, publish, make zip backup | Teddy (Claude helps) |
 | 10 | Mon Dec 7 | Buffer for last fixes; submit link + zip + disclosure | Teddy |
@@ -343,3 +343,5 @@ Deadpan. Never wink at the audience before the unmasking. The site should feel l
 - **Mon Dec 7:** Claude pulled and verified real quotes from primary sources (Altman "The Gentle Singularity" and "Reflections," Zuckerberg "Personal Superintelligence," Amodei "Machines of Loving Grace," Builder.ai "under the hood" page) and drafted Day 6 at Teddy's request; Teddy asked for full sentences rather than fragments, so every real card is a complete sentence. Teddy rewrote three satire lines. Added Day 6 (`5b6046b`): "Prophet or Parody?", 10 cards (5 real with source links, 5 satire), Amodei timeline caveat and Builder.ai bankruptcy context (with founder's dispute) as reveal notes, score messages. Fixed "bodys'" → "bodies'", added a missing period on card 2, matched Amodei's single quotes to the source. Tested the full game (10/10 answered, score message, links).
 - **Note:** builder.ai/under-the-hood is a defunct company's page and may go offline; if it does, swap in an archive.org link.
 - **Mon Dec 7:** At Teddy's request, reordered the Day 6 cards (`e9e3afe`) so real quotes aren't all in the left column. Fixed hand-mixed order R R S R S S R S R S: each column has a mix, never more than two of a kind in a row, and the game ends on the satire line "We're delivering the end." Same order on every visit.
+- **Mon Dec 7:** Gave Teddy a Day 7 build (claims, premises, course evidence from the Cognitive Outsourcing slides, one model line per part, sources) instead of finished prose, since Day 7 is the graded philosophical core. Teddy wrote Day 7. Added it (`9b9d1ec`) with mechanical edits only: removed a leftover outline line, fixed grammar and typos ("expectation rise" → "expectations rise," "obscolecence" → "obsolescence," "paint… in a corner" → "into a corner," "Firstly" → "First"), "This was evidenced in lecture" → "Studies covered in lecture found," "qualifies" → "validates" (flagged), and replaced Claude's own unverified scaffold claim "Most visitors can't reliably tell…" with "It is hard to reliably tell…". Formatted the sources list with full citations and links. Page layout: opening lede, small section headings, disclaimer, the question set large, then a small colophon (sources, disclosure, author line) below it.
+- **Mon Dec 7:** Did **not** put Teddy's AI-use disclosure or contribution statement on the page. His draft said "Every line of text on this landing page was written by me, with proofreading done by Claude," and described the founder letter as only proofread and the founder quotes as pulled by him. That isn't accurate: Claude drafted the Day 1 stand-in (title, founder name, slide, translations, fine print, much of the letter), the site-wide lines, the example sets for Days 2–5 that Teddy largely kept, the Day 6 title/intro/score messages/reveal notes and two satire lines, and found and verified the real quotes. Told Teddy plainly and asked for a corrected version; a dashed placeholder holds the spot.
