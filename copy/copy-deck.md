@@ -166,7 +166,7 @@ A Fortress from the Fears of the Future
 1. **Fear:** AI is on course to take over the world.^1
    **Fix:** Rent world-conquering technology without world-conquering effort.
 2. **Fear:** AI is advancing so fast it will replace your job.
-   **Fix:** Mindless™ is sharper than yours. Submit yourself to an AI capable of what you are not.
+   **Fix:** Mindless™ is sharper than you. Submit yourself to an AI capable of what you are not.
 3. **Fear:** Late adopters will be [[left behind|without a subscription]].
    **Fix:** Those who subscribe will be carried.
 
