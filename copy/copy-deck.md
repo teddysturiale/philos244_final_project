@@ -180,47 +180,58 @@ A Fortress from the Fears of the Future
 _Guide: tiers that think more for you as you pay more; the top tier can read like a level of salvation. Testimonials must be obviously fictional (invented names and situations)._
 
 ### Section title
-TODO
+Tiers of Devotion
 
 ### Pricing tiers
-_Guide: 3–4 tiers. Name, price, 3–5 features each._
 
 **Tier 1**
-- Name: TODO
-- Price: TODO
+- Name: Seeker
+- Price: Free
 - Features:
-  - TODO
+  - Mindless™ thinks for you up to 3 times a day
+  - Standard-issue opinions^1
+  - Community support (other Seekers)
 
 **Tier 2**
-- Name: TODO
-- Price: TODO
+- Name: Believer
+- Price: $19/mo
 - Features:
-  - TODO
+  - Unlimited thinking, but not from you
+  - [[Seamless memory offloading|Forgetting, automated]]
+  - Priority access to our pop-culture opinion ingestion, so you’re never wrong
+  - Weekend decision-making (subject to rate limiting during peak hours)
 
-**Tier 3**
-- Name: TODO
-- Price: TODO
+**Tier 3 (Most popular)**
+- Name: Devoted
+- Price: $49/mo
 - Features:
-  - TODO
+  - Everything in Believer
+  - [[AI-native|Impossible-to-replace-us]] workflows
+  - Mindless™ attends meetings, classes, and family dinners as you
+  - Personality presets: Ambitious, Agreeable, or Whatever Mindless™ Thinks
 
-**Tier 4 (optional)**
-- Name: TODO
-- Price: TODO
+**Tier 4**
+- Name: Inevitable
+- Price: Your undivided attention, billed in perpetuity
 - Features:
-  - TODO
+  - Everything in Devoted
+  - [[Enterprise-grade|Expensive]] surrender of free will
+  - Combats Alzheimer’s: Mindless™ remembers your life so you don't have to!
+  - A reserved seat in the future^2
+  - Renews automatically^3
 
 ### Testimonials
-_Guide: 3–4. Quote, invented name, invented role._
 
-1. "TODO" — TODO, TODO
-2. "TODO" — TODO, TODO
-3. "TODO" — TODO, TODO
+1. "I wrote my entire thesis with Mindless™. I'm told it's very good." — Priya Halvorsen, PhD candidate
+2. "Since upgrading to Devoted, I haven't made a single decision. My fiancée says I proposed. I'll take her word for it." — Dale Okafor, regional sales manager
+3. "Mindless™ gave me so much time back. I'm not sure what I've done with it." — Marguerite Fenn, retiree
+4. "My team's productivity is up 400%. I couldn't tell you who's on my team." — Brock Ellis, VP of Synergy^4
 
 #### Fine print
-1. TODO
-2. TODO
-3. TODO
-4. TODO
+1. Free-tier opinions are ad-supported and may reflect the views of our sponsors.
+2. Seat assignment is non-transferable and subject to the availability of the future.
+3. To cancel, Mindless™ must first determine that you want to cancel.
+4. Testimonials reflect user experiences as recalled by Mindless™ on the users' behalf.
 
 ---
 
