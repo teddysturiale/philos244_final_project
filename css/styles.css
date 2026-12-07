@@ -585,6 +585,36 @@ body.translated .hype { text-decoration: none; }
   color: #555;
   font-size: 15px;
 }
+.unmask-lede {
+  margin: 0 0 48px;
+  font-size: 24px;
+  line-height: 1.45;
+}
+.unmask h3 {
+  margin: 44px 0 12px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #555;
+}
+.unmask p { margin: 0 0 1em; }
+.colophon {
+  margin-top: 120px;
+  padding-top: 28px;
+  border-top: 1px solid #ddd;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.55;
+  color: #555;
+}
+.colophon h3 { margin-top: 0; }
+.colophon-sources { margin: 0 0 32px; padding-left: 1.3em; }
+.colophon-sources li { margin-bottom: 6px; }
+.colophon a { color: #333; word-break: break-word; }
+.colophon .build-placeholder { margin: 0 0 24px; }
+.colophon-author { margin-top: 24px !important; color: #222; font-weight: 600; }
 .the-question {
   margin: 96px 0 0;
   font-size: clamp(30px, 4.6vw, 46px);

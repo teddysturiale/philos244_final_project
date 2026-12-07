@@ -309,31 +309,42 @@ Half of these were said by real AI leaders. Half were written for this site. Can
 
 ## Day 7 — The Unmasking
 
-_Guide: the sincere turn. Plain language, about 300–400 words total. No translator markers here._
+_Teddy's text (Dec 7) with mechanical edits by Claude (grammar, typos, a leftover outline line removed, sources formatted)._
 
 ### Opening line
-TODO
+On the seventh day, the launch disappeared. Now, you have room to think for yourself.
 
 ### What this was
-TODO
+Inevitable, Inc. and Mindless™ are fictional. This site mimics an AI startup or frontier lab rolling out its new flagship model, copying the fervent tone and grandiosity of a tech company convinced its product is world-altering. The veil of irony was kept thin to show the comical extent to which founders romanticize their products and overstate their importance. Day 6 drives at the heart of this. It is hard to reliably tell the real quotes from mine, which shows how much hyperbole is used to advertise these products.
 
 ### The prophecy and the product
-TODO
+The pitch pulls on two main threads. First, the prophecy says the future is inevitable and superhuman. Technology will render humans obsolete, and we will be left behind. Then the product is introduced as the saving grace that can protect you from this obsolescence. The pitch uses fearmongering to paint the visitor into a corner from which a subscription to the product is the only escape. On Day 3, the company highlights and validates all the fears of its customers, bolstering its pitch for the solution (which can be purchased at several available tiers to ensure maximum capture).
 
 ### Why it matters
-TODO
+This ties back to themes from our cognitive offloading lessons. Risko and Gilbert (2016) establish the premise that we offload more when a task feels demanding relative to our own abilities. That demand is not only in the task itself. It is also socially structured by deadlines, workload and productivity expectations. As AI makes people more efficient, expectations rise. The rhetoric that AI will overpower people and take their jobs amplifies that socially structured demand, since corporations now expect productivity in line with what they know AI can produce. As expectations increase, people feel more pressure to use AI to keep up.
+
+Over time, the hopeless human-versus-machine rhetoric chips away at people’s confidence. If all these companies say the technology is smarter and more capable, then why should you believe otherwise? This lack of confidence shows up as increased reliance on AI tools, and offloading drifts from assistance to substitution to dependence, which lowers confidence further. Studies covered in lecture found that LLM users had a reduced ability to quote their own essays and weaker ownership of the content, and that LLM-only learning produced lower comprehension and retention. The testimonials on Day 4 highlight this consequence.
 
 ### The fair point
-TODO
+Offloading isn’t new or always bad. Socrates warned that writing would “produce forgetfulness” (*Phaedrus* 275a–b), yet writing traded some memory for more flexible thought. The lecture slides also report real gains, such as ChatGPT cutting writing-task time by about 40%. The argument is not that the technology is inherently bad. What is damaging is companies telling people that the future of humans is uncertain, and that purchasing a chatbot subscription can settle that uncertainty and prevent their obsolescence.
 
 ### The question (set large, last thing on the page)
 When a company tells you the future won't need your thinking, ask who's selling the replacement.
 
 ### Sources
-- TODO
+- Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. *Trends in Cognitive Sciences*, 20(9), 676–688.
+- Browne, K., & Watzl, S. (2026). The attention market—and what is wrong with it. *Philosophical Studies*, 183, 227–257.
+- Plato. *Phaedrus*, 275a–b.
+- PHILOS 244 lecture slides, “Cognitive Outsourcing.” University of Wisconsin–Madison, Fall 2026.
+- Altman, S. (2025, June 10). The Gentle Singularity. https://blog.samaltman.com/the-gentle-singularity
+- Altman, S. (2025, January). Reflections. https://blog.samaltman.com/reflections
+- Zuckerberg, M. (2025, July 30). Personal Superintelligence. https://www.meta.com/superintelligence/
+- Amodei, D. (2024, October). Machines of Loving Grace. https://www.darioamodei.com/essay/machines-of-loving-grace
+- Builder.ai. How AI and humans work together to build your app. https://www.builder.ai/under-the-hood
+- The Register. (2025, May 21). Report on Builder.ai’s insolvency. https://www.theregister.com/2025/05/21/builderai_insolvency/
 
-### AI-use disclosure
-TODO
+### AI-use disclosure and contribution statement
+PENDING. Teddy's first draft said every line of text was his with Claude only proofreading, which isn't accurate (see the Progress Log, Dec 7). Waiting for his corrected version.
 
 ### Author line
-TODO
+Theodore Sturiale · PHILOS 244 · Fall 2026
